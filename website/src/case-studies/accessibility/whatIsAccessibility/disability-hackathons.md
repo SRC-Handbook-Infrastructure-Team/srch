@@ -1,4 +1,5 @@
 ---
+type: sidebar
 title: "Disability Case Study: Hackathons"
 tags: ["accessibility", "whatIsAccessibility"]
 ---

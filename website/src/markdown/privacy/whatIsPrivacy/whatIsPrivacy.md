@@ -162,13 +162,17 @@ Wheeler, Evan. _Security Risk Management: Building an Information Security Risk 
 ## Sidebar
 
 van-buren-v-united-states:
-CaseStudy: privacy/whatIsPrivacy/van-buren-v-united-states
+Heading: Sidebar: Van Buren v. United States
+The notion of access to private information as a binary operator underpins the Supreme Court’s 2021 decision in [_Van Buren v. United States_](https://www.oyez.org/cases/2020/19-783), which clarified the meaning of the Computer Fraud and Abuse Act (CFAA). In the majority opinion, Justice Amy Coney Barrett wrote, “liability under [two clauses of the CFAA] stems from a gates-up-or-down inquiry—one either can or cannot access a computer system, and one either can or cannot access certain areas within the system” (2021, 13).
 
 man-in-the-middle-attack:
-CaseStudy: privacy/whatIsPrivacy/man-in-the-middle-attack
+Heading: Sidebar: Man-in-the-Middle Attack
+For more details on man-in-the-middle (MITM) attacks, see [“What is a man-in-the-middle (MITM) attack?”](https://www.ibm.com/think/topics/man-in-the-middle) from IBM.
+
+**Case:** Edward Snowden publicized evidence that the U.S. National Security Agency (NSA) was intercepting traffic between Yahoo and Google data centers through a surveillance program known as MUSCULAR. See the 2013 Washington Post article ["NSA infiltrates links to Yahoo, Google data centers worldwide, Snowden documents say"](https://www.washingtonpost.com/world/national-security/nsa-infiltrates-links-to-yahoo-google-data-centers-worldwide-snowden-documents-say/2013/10/30/e51d661e-4166-11e3-8b74-d89d714ca4dd_story.html) by Gellman and Soltani to learn more.
 
 contextual-integrity:
-Heading: Note: Contextual Integrity
+Heading: Sidebar: Contextual Integrity
 For more, watch and/or read Voices of VR’s ["Primer on the Contextual Integrity Theory of Privacy with Philosopher Helen Nissenbaum"](https://voicesofvr.com/998-primer-on-the-contextual-integrity-theory-of-privacy-with-philosopher-helen-nissenbaum/).
 
 Contextual integrity is applicable in legal and policy discussions of privacy. Its advocates assert that it is more comprehensive than the predominant [Fair Information Practice Principles](https://www.fpc.gov/resources/fipps/) (FIPPs) model.
@@ -178,14 +182,18 @@ The information flow control (IFC) model in cybersecurity can be seen as operati
 Not all aspects of Nissenbaum’s theory are straightforward to operationalize (e.g. some transmission principles such as “with consent”). IFC systems that allow for more nuanced control are an active area of research. The 2024 paper [“Sesame: Practical End-to-End Privacy Compliance with Policy Containers and Privacy Regions”](https://doi.org/10.1145/3694715.3695984) from Brown’s Efficient and Trustworthy Operating Systems (ETOS) Group is an example of such work.
 
 constitutionally-protected-reasonable-expectation-of-privacy:
-CaseStudy: privacy/whatIsPrivacy/constitutionally-protected-reasonable-expectation-of-privacy
+Heading: Sidebar: Reasonable Expectation of Privacy
+**Case:** In his oft-cited concurrence to [_Katz v. United States_](https://www.oyez.org/cases/1967/35) (1967), Justice Harlan writes that a telephone booth is a private setting, more similar to one’s home, where one has a reasonable expectation of privacy, than to a field, where one does not have such an expectation. The delineation of public and private spheres in Katz is in relation to the Fourth Amendment protection against unreasonable searches and seizures by the government.
+
+**Case:** In [_Griswold v. Connecticut_](https://www.oyez.org/cases/1964/496) (1965), the Court found that a right to marital privacy inferred from the guarantees of the First, Third, Fourth, Fifth, and Ninth Amendments prevented the state from making contraceptive use illegal for married couples. This legal conception of privacy has been continually challenged. In a dissent to the original case, Justice Potter Stewart wrote, “I can find no such general right of privacy in the Bill of Rights, in any other part of the Constitution, or in any case ever before decided by this Court” (530). More recently, Justice Clarence Thomas rejected the argument behind Griswold in his concurrence to [_Dobbs v. Jackson Women’s Health Organization_](https://www.oyez.org/cases/2021/19-1392) (2022), which eliminated the constitutional right to abortion.
 
 warren-and-brandeis:
 Heading: Note: Warren and Brandeis
 For more on Warren and Brandeis, see the original article ["The Right to Privacy"](https://groups.csail.mit.edu/mac/classes/6.805/articles/privacy/Privacy_brand_warr2.html) (1890) or explore their ideas further in ["The Right to Be Let Alone"](https://sk.sagepub.com/hnbk/edvol/the-sage-guide-to-key-issues-in-mass-media-ethics-and-law/chpt/20-right-be-let-alone?PageNum=306) (2015) by Freivogel.
 
 developing-appropriate-privacy-protections:
-CaseStudy: privacy/whatIsPrivacy/developing-appropriate-privacy-protections
+Heading: Note: Developing Appropriate Privacy Protections
+Since 2000, the Supreme Court has considered how privacy protections apply to thermal-imaging ([_Kyllo v. United States_](https://www.oyez.org/cases/2000/99-8508)), GPS tracking ([_United States v. Jones_](https://www.oyez.org/cases/2011/10-1259)), and cellphone records ([_Carpenter v. United States_](https://www.oyez.org/cases/2017/16-402)) among other emerging technologies.
 
 previously-unimaginable-intrusions:
 Heading: Note: Technology and Intrusions into Private Spheres

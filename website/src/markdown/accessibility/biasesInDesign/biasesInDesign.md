@@ -125,13 +125,21 @@ Heading: Note: Mental Models
 Internal representations of how individuals expect something to function based on past experiences. We may treat our own mental models as universal and therefore risk creating systems that only work for people with similar backgrounds and abilities to ours.
 
 mouse-reliance-for-navigation:
-CaseStudy: accessibility/biasesInDesign/mouse-reliance-for-navigation
+Heading: Sidebar: Mouse Reliance for Navigation
+A designer who primarily uses a mouse may create an interface with hover-dependent menus and drag-and-drop functionality, assuming these interactions are intuitive. When they rely solely on their own mental model of interaction, they risk excluding users who navigate with keyboards, screen readers, or voice commands. This design solution is only effective for people with similar motor abilities and preferences, reflecting a bias in the designer’s mental model and thus overlooking users with needs that differ from the designer’s.
 
 draw-toast:
-CaseStudy: accessibility/biasesInDesign/draw-toast
+Heading: Sidebar: Mental Model Exercise with Draw Toast
+Want to see mental models in action?
+Try this exercise: take 30 seconds to sketch how you make toast. Now compare your drawing with someone else’s. You’ll likely find significant variation, showing how differently we might conceptualize the same routine task.
+
+From the Draw Toast website: “\[drawings range from\] crisp and clear to cluttered and confused and from those that look at the whole system to those that pick out a single component. The point is to highlight the biases. No single drawing is complete or comprehensive. Each simply represents a point of view.”[^5]
+
+In design, we might assume our toast-making process is universal, but users might have completely different mental models. Get step-by-step instructions for the activity at [http://www.drawtoast.com/](http://www.drawtoast.com/). ![Examples of the toast-making process](/assets/primer-photos/accessibility/biases/drawToast.png)
+Figure 1\. Examples of the toast-making process.
 
 system-1-and-system-2-thinking:
-Heading: Note: System 1 and System 2 Thinking
+Heading: Sidebar: System 1 and System 2 Thinking
 
 To understand why these automatic processes may dominate our thinking, we can look to Kahneman’s dual-system theory. The theory provides a two-system basis for human decision-making: System 1 for fast, intuitive thinking and System 2 for slow, deliberate reasoning. For further elaboration on the mechanisms of these two systems, see Kahneman’s _Thinking Fast and Slow_.[^8]
 

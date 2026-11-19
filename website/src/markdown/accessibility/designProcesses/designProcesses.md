@@ -9,7 +9,7 @@ lastUpdated: April 21, 2026
 When designing a product, there are many possible routes from ideation to implementation. Design processes provide structure along these routes, offering methods for gathering user needs, testing ideas, and iterating on products through feedback.
 
 Thoughtful design processes that take users' needs into account support **usability** and **accessibility**. Usability refers to the ease of access and use of a product or service, and accessibility includes the evaluation and implementation of accessibility standards.
-The forthcoming Understanding Accessibility Standards primer will introduce key standards and legal requirements that designers consider. Integrating these standards throughout the iterative design process helps us discover accessibility barriers earlier and reflect critically on these products through an accessibility lens.
+The [Accessibility Standards](/accessibility/accessibilityStandards) primer introduces key standards and legal requirements that designers consider. Integrating these standards throughout the iterative design process helps us discover accessibility barriers earlier and reflect critically on these products through an accessibility lens.
 
 ## Core Design Concepts
 
@@ -114,7 +114,7 @@ However, the curb cut effect is not always guaranteed. If a design solves a barr
 
 The next step is understanding how those core design concepts come to life in practice with **Design Processes**. The following design processes reflect varying degrees of user involvement, from conducting research on users to engaging users as collaborators in participatory design.
 
-In the US, laws such as the ADA require that physical and digital environments be usable by people with disabilities, while standards like WCAG extend those requirements into more specific technical guidance. These represent the floor of accessible design, which is necessary but not sufficient for meaningful inclusion. For detailed information on specific legal requirements and accessibility standards like WCAG, see the Accessibility Standards primer.
+In the US, laws such as the ADA require that physical and digital environments be usable by people with disabilities, while standards like WCAG extend those requirements into more specific technical guidance. These represent the floor of accessible design, which is necessary but not sufficient for meaningful inclusion. For detailed information on specific legal requirements and accessibility standards like WCAG, see the [Accessibility Standards](/accessibility/accessibilityStandards) primer.
 
 Beyond these standards, designers can engage a range of processes that bring users increasingly into the center of the design process.
 
@@ -187,7 +187,8 @@ No single design process guarantees accessibility. Instead, accessibility grows 
 ## Sidebar
 
 simplifying-choices:
-CaseStudy: accessibility/designProcesses/simplifying-choices
+Heading: Note: Simplifying Choices
+The settings menus on the Nintendo Switch group options into clear categories (e.g., “Controllers and Sensors,” “System,” “Accessibility Features”). The interface shows only a manageable set of choices at each step. By reducing choice overload, the system supports users who may struggle with dense information or small motor movements.
 
 seeing-ai-for-blind-and-low-vision-users:
 CaseStudy: accessibility/designProcesses/seeing-ai-for-blind-and-low-vision-users
@@ -196,19 +197,34 @@ inclusive-design:
 CaseStudy: accessibility/designProcesses/inclusive-design
 
 iphone-volume-and-brightness-sliders:
-CaseStudy: accessibility/designProcesses/iphone-volume-and-brightness-sliders
+Heading: Sidebar: Mapping
+![iPhone volume and brightness sliders](/assets/primer-photos/accessibility/designProcesses/mappingExample.png)
+
+The iPhone volume and brightness sliders are an example of Natural Mapping. A vertical slider for volume control provides natural mapping—sliding up increases the volume, sliding down reduces it. This mapping corresponds to spatial metaphors users already understand.
+
+Providing clear visual labels and multimodal cues (e.g., haptic or audio feedback) helps ensure users with varying cultural or sensory backgrounds can understand the control’s behavior.
 
 whatsapp-message-delivery-feedback:
-CaseStudy: accessibility/designProcesses/whatsapp-message-delivery-feedback
+Heading: Sidebar: Message Delivery Feedback in WhatsApp
+![WhatsApp Messages showing different checkmarks for sent, delivered, and read](/assets/primer-photos/accessibility/designProcesses/feedbackExample.png)
+
+On WhatsApp, visual checkmark indicators serve as feedback for different states of the text after the user sends it. When a user sends a message, the app provides multimodal feedback, including a tactile vibration, a visual checkmark indicator, and an auditory notification that the user can turn on. This multimodal feedback makes sure that users, including those who may be blind, hard of hearing, or easily distracted, can confirm that their text is sent through and understand the system status clearly.
 
 affordance-and-signifiers:
-CaseStudy: accessibility/designProcesses/affordance-and-signifiers
+Heading: Sidebar: Affordance and Signifiers
+![on and off power switch symbols](/assets/primer-photos/accessibility/designProcesses/affordanceExample.png)
+Example of an Affordance—showing that the button can be turned on and off
+
+![Active green submit button and inactive grey submit button](/assets/primer-photos/accessibility/designProcesses/signifierExample.png) Example of Signifiers—showing that a green button means Submit, while a gray button means an action is not yet available. Consider the universal “power” symbol—a circle (O) for “off” and a line (I) for “on.”
+
+These shapes indicate the affordance (a button can be pressed) and serve as signifiers that communicate its state. Similarly, a green button on a digital form signifies “Submit” or “Continue,” while a gray, disabled button signifies that an action is not yet available. These digital affordances help users with limited vision or cognitive differences when paired with text labels or screen reader cues.
 
 universal-design:
 CaseStudy: accessibility/designProcesses/universal-design
 
 closed-captions:
-CaseStudy: accessibility/designProcesses/closed-captions
+Heading: Note: Closed Captions
+Closed captions were originally designed for people who are deaf or hard of hearing. But today, they benefit a much broader audience: people watching videos in noisy environments (like gyms or airports), non-native speakers learning a language, viewers in quiet spaces (like libraries or late at night), and anyone who prefers to read along while watching. This demonstrates the curb cut effect—a feature designed for accessibility becomes useful for many.[^11]
 
 co-creating-ar-activities-with-older-adults:
 CaseStudy: accessibility/designProcesses/co-creating-ar-activities-with-older-adults
@@ -217,7 +233,7 @@ co-designing-with-kids-with-complex-needs:
 CaseStudy: accessibility/designProcesses/co-designing-with-kids-with-complex-needs
 
 arnsteins-ladder:
-Heading: Note: Arnstein’s Ladder of Participation
+Heading: Sidebar: Arnstein’s Ladder of Participation
 Sherry R. Arnstein’s 1969 Ladder of Citizen Participation highlights a key idea in the design process and accessibility: “There is a critical difference between going through the empty ritual of participation and having the real power needed to affect the outcome of the process."[^1] Arnstein outlines eight layers of participation, grouped into three levels:
 
 - **Nonparticipation**: Manipulation, Educating

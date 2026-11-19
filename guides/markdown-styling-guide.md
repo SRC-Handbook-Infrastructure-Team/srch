@@ -87,18 +87,20 @@ Format:
 ## Sidebar
 
 term-key:
-Heading: Drawer Title
+Heading: Note: Drawer Title
 Drawer body markdown here.
 
 another-term:
-Another drawer body.
+Heading: Sidebar: Drawer Title
+Longer explanatory content here.
 ```
 
 Rules:
 
 - Each drawer key must be on its own line and end with a colon.
 - Keys are matched without case sensitivity.
-- Heading sets the drawer title shown to users.
+- Begin each heading with `Note:` for a short definition or explanation, or `Sidebar:` for longer context that is not a case study. The prefix sets the label and icon and is not displayed in the title.
+- For a case study, use `CaseStudy: section/primer/file` beneath the drawer key and maintain the content in the case-study directory. The app labels it as a Case Study.
 - Drawer body text continues until the next key line.
 - If you include a header in the drawer body markdown, make sure it is h4 (#### Header).
 

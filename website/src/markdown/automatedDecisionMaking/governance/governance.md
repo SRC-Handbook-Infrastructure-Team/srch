@@ -296,37 +296,77 @@ Moving forward, successful AI governance will depend on building institutional c
 ## Sidebar
 
 data-governance:
-CaseStudy: automatedDecisionMaking/governance/data-governance
+Heading: Sidebar: Data Governance
+**Privacy-enhancing technologies (PETs)** enable data analysis while protecting individual privacy through methods like differential privacy, federated learning, and homomorphic encryption. For example, the US Census Bureau adopted differential privacy for the 2020 Census[^62]. By adding carefully calibrated statistical noise to aggregate data releases, the Bureau ensured that no individual’s information could be reverse-engineered from public statistics.
 
 algorithmic-governance:
-CaseStudy: automatedDecisionMaking/governance/algorithmic-governance
+Heading: Sidebar: Algorithmic Governance
+**Reinforcement Learning from Human Feedback (RLHF)**[^49] and Anthropic’s Constitutional AI[^11] exemplify governance-by-design, encoding normative values into training objectives. In RLHF, models are aligned with human preferences by learning from ranked responses, usually with safety and helpfulness as guiding principles. In particular, Constitutional AI builds on this by replacing human raters with a “constitution” of ethical criteria for the model to critique and refine its own outputs. Overall, these design-based approaches operationalize governance goals into the model’s objective function, shifting oversight upstream into the development process.
 
 standards:
-CaseStudy: automatedDecisionMaking/governance/standards
+Heading: Sidebar: AI Governance Standards
+**Principles-based standards** usually articulate high-level values that organizations should aim to uphold. For instance, the OECD AI Principles[^60] established principal values for innovative and trustworthy AI, including human-centered values, transparency, robustness, accountability, and respect for human rights. **Procedural standards** offer structured guidance on how to identify, manage, and regulate risks and harms throughout the AI lifecycle. For example, the NIST AI Risk Management Framework (AI RMF)[^59] provides structured, procedural guidance for organizations to identify, assess, and manage AI risks throughout the model lifecycle. It is distinguished from principle-based approaches by offering a concrete methodology that maps risks to organizational contexts. Among various procedural standards, AI Impact Assessment (AIIA)[^5] represents a special mechanism that systematically evaluates potential harms before deployment. Typically, AIIAs involve documenting the system’s purpose and context, identifying affected stakeholders, analyzing risks across dimensions, and establishing ongoing monitoring protocols.
 
 market-forces:
-CaseStudy: automatedDecisionMaking/governance/market-forces
+Heading: Sidebar: Market Forces Influencing AI Governance
+Venture capital firm Andreessen Horowitz (a16z)[^10] shows how market actors shape governance through strategic advocacy against regulation. Through white papers, Congressional testimony, and public campaigns, a16z has lobbied for "innovation-friendly" policies that minimize compliance burdens on startups, arguing that heavy-handed regulation would disadvantage US competitiveness and concentrate power in incumbent tech giants who can afford compliance costs.
 
 procurement-governance:
-CaseStudy: automatedDecisionMaking/governance/procurement-governance
+Heading: Sidebar: Procurement Governance
+Government procurement functions as a powerful market-based governance mechanism by making responsible AI practices a condition of accessing public contracts. For example, California’s GenAI procurement guidelines[^19] require risk assessments conducted by state agencies and vendor disclosures about AI capabilities. The mechanism shifts accountability upstream by requiring compliance during development rather than after deployment.
 
 binding-rules:
-CaseStudy: automatedDecisionMaking/governance/binding-rules
+Heading: Sidebar: Legally Binding Rules in AI Governance
+The EU Artificial Intelligence Act[^33], which entered into force in August 2024, marks the world’s first comprehensive horizontal AI regulation. It introduces a risk-based framework that classifies AI systems into four risk tiers: minimal, limited, high, and prohibited. The Act creates enforcement through both national authorities and significant fines, which sets a potential “Brussels Effect[^14]” where global companies adopt EU standards internationally. In the US, the legislative landscape is much more fragmented. Both Virginia’s HB2094[^64] and Colorado’s AI Act[^26] adopt a decision-centric consumer-protection approach, defining AI risk through consequential decision-making capabilities and concrete involvement.
 
 civic-communities:
-CaseStudy: automatedDecisionMaking/governance/civic-communities
+Heading: Sidebar: Civic Advocacy in AI Governance
+Founded by Joy Buolamwini, the Algorithmic Justice League (AJL)[^7]’s campaign against facial recognition bias pushed both corporate reform and municipal legislation. AJL initially exposed severe accuracy disparities in commercial facial recognition systems through research, which catalyzed corporate responses from IBM[^38], Amazon[^8], and Microsoft[^41], as well as legislative actions, with multiple US cities banning government use of the technology.
 
 ai-legislation:
-CaseStudy: automatedDecisionMaking/governance/ai-legislation
+Heading: Sidebar: AI Legislation
+#### European Union
+
+The EU AI Act[^33] is the world’s first comprehensive horizontal AI regulation. It categorizes systems into risk tiers and imposes requirements accordingly, such as transparency, documentation, and liability structures.
+
+#### China
+
+In 2021, China introduced binding AI regulations through the Cyberspace Administration of China (CAC)[^27], targeting recommendation algorithms, deepfakes, and generative AI.
+
+#### United States
+
+No national AI law equivalent to the EU AI Act currently exists; instead, executive actions like EO 14110[^35] aim to coordinate federal agency efforts on AI safety, transparency, and equity.
 
 regulatory-organizations:
-CaseStudy: automatedDecisionMaking/governance/regulatory-organizations
+Heading: Sidebar: Regulatory Organizations
+#### United States
+
+**Federal Trade Commission (FTC)**[^36]: Addresses and prevents deceptive and unfair practices in AI systems through consumer protection and competition laws. See the FTC’s Artificial Intelligence tag page[^37].
+
+**Department of Justice (DOJ)**[^28]: Enforces anti-discrimination and antitrust law as it intersects with AI use, combating criminal misuses of AI and ensuring its deployment aligns with legal and ethical principles. See the DOJ’s Artificial Intelligence Strategy[^29].
+
+**Equal Employment Opportunity Commission (EEOC)**[^31]: Ensures that AI tools used in employment decisions do not create barriers or perpetuate bias based on protected characteristics, applying existing federal anti-discrimination laws. See the EEOC’s role in AI[^30].
+
+#### Europe
+
+**The EU Commission**[^34], with support from the EU AI Office[^32], creates and enforces AI legislation like the AI Act, while national regulatory authorities are responsible for implementing and overseeing the rules at the Member State level. See the Overview of all AI Act National Implementation Plans[^48].
+
+#### China
+
+**Cyberspace Administration of China (CAC)**[^27]: Formulates and enforces rules on AI development and use, with a strong focus on content moderation, data security, and generative AI usage.
+
+**Ministry of Industry and Information Technology (MIIT)**[^42]: Guides national AI development through strategic initiatives: industry standards, computing infrastructure, ethical guidelines, fostering innovation ecosystems, etc.
 
 us-state-governments:
-CaseStudy: automatedDecisionMaking/governance/us-state-governments
+Heading: Sidebar: State-Level AI Legislation
+California introduced several landmark bills focusing on high-risk AI systems, deepfake disclosure, and safety audits, most notably the Transparency in Frontier Artificial Intelligence Act (SB 53), making it the first US state to directly regulate the safety of powerful AI models. The state has implemented an extensive suite of laws focusing on transparency[^16], consumer protection[^18], and the use of AI in specific sectors like healthcare[^15] and employment[^17].
+
+New York City regulates AI through its landmark Automated Employment Decision Tools (AEDT)[^46] law, requiring employers to conduct annual bias audits, notify candidates about automated employment decision tool usage, and allow candidates to request alternative processing. The city also launched an AI Action Plan[^45] in 2023 to govern its own use of AI and support agency implementation.
 
 standard-setting-bodies:
-CaseStudy: automatedDecisionMaking/governance/standard-setting-bodies
+Heading: Sidebar: Standard-Setting Bodies in AI Governance
+The National Institute of Standards and Technology (NIST)[^43] introduced the AI Risk Management Framework (AI RMF)[^59] that helps organizations identify, assess, and manage risks associated with AI systems across sectors. The framework effectively translates abstract principles like “trustworthiness” into concrete, assessable organizational practices. The Center for AI Standards and Innovation (CAISI), established within NIST, represents a federal effort to build technical capacity for evaluating frontier AI models and developing safety standards. Similarly, in the UK, emerging bodies like the AI Security Institute (AISI)[^6] are tasked with model evaluation and ecosystem oversight. It is worth noting that AISI has secured voluntary commitments from major AI developers to provide early access to models for pre-deployment safety testing, which is a significant governance innovation that addresses the information asymmetry between industry and government stakeholders.
 
 testimonials-in-policy-hearings:
-CaseStudy: automatedDecisionMaking/governance/testimonials-in-policy-hearings
+Heading: Sidebar: Testimonials from Academic Institutions in AI Governance
+This response[^2] from the Association of American Universities (AAU) to the Trump administration’s RFI on the AI Action plan shows what American universities/research institutions seek from the government in the context of AI development. AAU’s “overarching recommendation for the new AI Action Plan is to pursue a focused initiative to accelerate AI for discovery” and that “this initiative should seek to align government investments with industry, universities, and other stakeholders to develop the tools, practices, partnerships, and infrastructure to catalyze scientific progress using AI.”

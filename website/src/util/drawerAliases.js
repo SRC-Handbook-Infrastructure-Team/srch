@@ -8,7 +8,9 @@ export const drawerAliases = {
   "accessibility/designProcesses/universal-symbols":
     "affordance-and-signifiers",
   "accessibility/whatIsAccessibility/can-be-addressed":
-    "digital-equity-upi-and-black-girls-code",
+    "unified-payments-interface",
+  "accessibility/whatIsAccessibility/digital-equity-upi-and-black-girls-code":
+    "unified-payments-interface",
   "accessibility/whatIsAccessibility/in-practice": "iphone-home-screens",
   "accessibility/whatIsAccessibility/perspectives": "disability-hackathons",
   "accessibility/whatIsAccessibility/we-are-familiar-with":

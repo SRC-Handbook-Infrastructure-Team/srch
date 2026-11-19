@@ -348,15 +348,22 @@ html[data-theme="dark"] .topic-card:hover .card-icon-wrap svg {
     padding-right: 18px;
   }
 
-  .grid-overlay-box {
-    padding: 18px !important;
+  .shared-grid .grid-content {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .shared-grid .grid-overlay-box {
+    padding-top: 18px;
+    padding-bottom: 18px;
     width: 100% !important;
   }
 
   .grid-content {
     margin-right: 0 !important;
   }
-   .grid-text-box {
+
+  .grid-text-box {
     padding: 18px;
     margin-right: 0 !important;
   }
@@ -647,15 +654,25 @@ html[data-theme="dark"] .topic-card:hover .card-icon-wrap svg {
   margin: 0;
 }
 
-.grid-overlay-box {
-  padding-top: 2rem;
-  padding-bottom: 2rem;
-  padding-left: 2rem;
-  padding-right: 2rem;
-  margin-top: 17vh;
-  width: 64%;
+.shared-grid .grid-content {
+  width: 100%;
+  align-items: flex-start;
+  padding-left: calc((100% - 64%) / 2 + 2rem);
+  padding-right: calc((100% - 64%) / 2 + 2rem);
+  box-sizing: border-box;
 }
 
-.grid-text-box {
-  margin-right: 10rem;
+.shared-grid .grid-overlay-box {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  padding-left: 0;
+  padding-right: 0;
+  margin-top: 17vh;
+  width: 100%;
+  max-width: 40rem;
+}
+
+.shared-grid .grid-text-box {
+  margin-right: 0;
+  width: 100%;
 }

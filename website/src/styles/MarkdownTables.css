@@ -17,6 +17,20 @@
   border: 1px solid var(--color-dark-border);
 }
 
+.md-table:has(.contrast-example) {
+  width: max-content;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.md-table .md-table-cell:has(.contrast-on-black) {
+  background: #000;
+}
+
+.md-table .md-table-cell:has(.contrast-on-white) {
+  background: #fff;
+}
+
 .md-table thead th,
 .md-table-header-cell {
   background: var(--color-accent);

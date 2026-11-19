@@ -11,7 +11,7 @@ import ReactMarkdown from "react-markdown";
 import rehypeRaw from "rehype-raw";
 import { visit } from "unist-util-visit";
 import { MdArrowForward } from "react-icons/md";
-import { LuBriefcase, LuStickyNote } from "react-icons/lu";
+import { LuBookOpen, LuBriefcase, LuStickyNote } from "react-icons/lu";
 import { useLayout } from "../layouts/LayoutContext";
 import { useDrawerScrollWatcher } from "../hooks/useDrawerScrollWatcher";
 import MarkdownRenderer, {
@@ -634,16 +634,21 @@ function MarkdownPage() {
     const headingText = String(heading || "")
       .replace(/:$/, "")
       .trim();
-    const isNote = /^Note:/i.test(headingText);
-    const displayHeading = isNote ? heading.replace(/^Note:\s*/i, "") : heading;
-    const DrawerIcon = isNote ? LuStickyNote : LuBriefcase;
+    const typeMatch = /^(Note|Sidebar|Case Study|Case Studies):/i.exec(headingText);
+    const drawerType = typeMatch?.[1].toLowerCase() === "case studies" ? "case study" : typeMatch?.[1].toLowerCase() || "note";
+    const displayHeading = drawerType === "case study"
+      ? heading.replace(/^Case (Study|Studies):\s*/i, (_, word) => `Case ${word.toLowerCase() === "studies" ? "Studies" : "Study"}: `)
+      : typeMatch
+      ? heading.replace(/^(Note|Sidebar|Case Study):\s*/i, "")
+      : heading;
+    const DrawerIcon = drawerType === "case study" ? LuBriefcase : drawerType === "sidebar" ? LuBookOpen : LuStickyNote;
 
     const node = (
       <>
         <div className="drawer-meta-label">
           <span className="drawer-meta-label-row">
             <DrawerIcon className="drawer-meta-label-icon" aria-hidden="true" />
-            <span>{isNote ? "NOTE" : "CASE STUDY"}</span>
+            <span>{drawerType.toUpperCase()}</span>
           </span>
           <span className="drawer-heading-title-row">
             {highlightText(
@@ -669,7 +674,7 @@ function MarkdownPage() {
             includeReferences={false}
           />
         </div>
-        {!isNote && (
+        {drawerType === "case study" && (
           <button
             type="button"
             className="case-study-library-back-link"

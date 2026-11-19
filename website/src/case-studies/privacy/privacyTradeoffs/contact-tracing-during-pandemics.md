@@ -1,5 +1,5 @@
 ---
-title: "Case Study: Contact Tracing During Pandemics"
+title: "Case Studies: Contact Tracing During Pandemics"
 tags: ["privacy", "privacyTradeoffs"]
 ---
 

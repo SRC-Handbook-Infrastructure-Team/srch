@@ -161,7 +161,9 @@ export function composeCaseStudyMarkdown(markdown, studies) {
         text.replace(/\[\^([^\]]+)\]/g, (full, key) =>
           remap[key] === undefined ? full : `[^${remap[key]}]`,
         );
-      const replacement = `Heading: ${rewrite(study.title)}\n${rewrite(study.content)}`;
+      const title = rewrite(study.title);
+      const heading = /^Case Stud(?:y|ies):/i.test(title) ? title : `Case Study: ${title}`;
+      const replacement = `Heading: ${heading}\n${rewrite(study.content)}`;
       return block.replace(/^[ \t]*CaseStudy:[ \t]*\S+[ \t]*$/m, replacement);
     })
     .join("");

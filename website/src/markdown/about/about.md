@@ -13,7 +13,7 @@ SRCH is not quite a textbook, but rather a [scholarly dynamic reference work](ht
 
 # How to Use the Handbook
 
-The SRC Handbook is currently organized into three core modules: [Privacy](/privacy), [Accessibility](/accessibility), and [Automated Decision Making](/automatedDecisionMaking), with a fourth Generative AI module coming soon. Each module contains primers aligned to learning objectives, with side panels throughout that expand on key ideas, definitions, and case studies. Each primer can be understood on its own, although many reference content and explanations from other primers. Use these primers to:
+The SRC Handbook is currently organized into four core modules: [Privacy](/privacy), [Accessibility](/accessibility), [Automated Decision Making](/automatedDecisionMaking), and [Sustainability](/sustainability). Each module contains primers aligned to learning objectives, with side panels throughout that expand on key ideas, definitions, and case studies. Each primer can be understood on its own, although many reference content and explanations from other primers. Use these primers to:
 
 - Learn more about the intersections between technology and society
 

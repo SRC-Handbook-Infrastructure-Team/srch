@@ -147,7 +147,7 @@ Algorithmic fairness attempts to reconcile the technical logic of machine learni
 ## Sidebar
 
 proxy-problem:
-Heading: Note: The Proxy Problem
+Heading: Sidebar: The Proxy Problem
 The proxy problem arises when features in a dataset encode information about sensitive attributes indirectly through statistical correlation. Even if protected variables such as race, gender, or age are excluded, the joint distribution of other variables often contains enough signal to allow a model to infer them. In large datasets, these correlations can be subtle and nonlinear, amplified by the capacity of modern learning algorithms to detect complex dependencies. These proxies mean that prediction can be influenced by sensitive attributes, even if excluded.
 
 Formally, if a sensitive attribute _A_ is not included in the feature set _X_, but some subset of _X_ still provides information about _A_, then the model’s prediction function _f(X)_ will depend on _A_ indirectly.
@@ -171,7 +171,7 @@ Various mitigation strategies aim to reduce this dependence:
 However, these techniques rely on assumptions about the data-generating process and causal structure, and they rarely remove proxy influence completely. Because social and economic variables are deeply correlated, proxy effects are often unavoidable. Effective fairness assessment must therefore consider both explicit use of sensitive attributes and their indirect presence throughout the feature space.
 
 individual-fairness:
-Heading: Note: Individual Fairness
+Heading: Sidebar: Individual Fairness
 
 #### Formal definition:
 
@@ -194,7 +194,7 @@ A valid, ethically defensible, and task-relevant similarity metric exists that c
 - Potentially substantial computational overhead, as pairwise or neighborhood-based fairness checks scale poorly to large datasets.
 
 independence:
-Heading: Note: Independence
+Heading: Sidebar: Independence
 
 #### Formal definition:
 
@@ -217,7 +217,7 @@ Differences in outcome rates across groups reflect inherent unfairness, not legi
 - Can reduce predictive accuracy by forcing equal selection rates across dissimilar populations.
 
 separation:
-Heading: Note: Separation
+Heading: Sidebar: Separation
 
 #### Formal definition:
 
@@ -241,7 +241,7 @@ Differences in error rates across groups are unfair, even if true outcome rates 
 - Conflicts with sufficiency when outcome base rates differ across groups.
 
 sufficiency:
-Heading: Note: Sufficiency
+Heading: Sidebar: Sufficiency
 
 #### Formal definition:
 
@@ -267,7 +267,7 @@ Prediction scores represent true and comparable probabilities across all groups 
 - Depends on accurate ground-truth labels, which may embed social, historical, or measurement bias.
 
 the-impossibility-theorem:
-Heading: Note: The Impossibility Theorem
+Heading: Sidebar: The Impossibility Theorem
 The impossibility theorem in algorithmic fairness formalizes the claim that standard group fairness criteria—independence, separation, and sufficiency—cannot all hold simultaneously except under restrictive or trivial conditions. The result follows from the probabilistic relationships among the sensitive attribute (_A_), the true outcome (_Y_), and the model prediction (_Ŷ_). Each fairness criterion specifies a conditional independence constraint, as defined above:
 
 - Independence: _Ŷ_ is independent of _A → Ŷ ⟂ A_
@@ -305,7 +305,7 @@ individual-vs-group-fairness:
 CaseStudy: automatedDecisionMaking/fairness/individual-vs-group-fairness
 
 recent-research:
-Heading: Note: Research on the Limits of the Impossibility Theorem
+Heading: Sidebar: Research on the Limits of the Impossibility Theorem
 Recent works have sought to push the boundaries of the impossibility theorem:
 
 In [“The Possibility of Fairness: Revisiting the Impossibility Theorem in Practice,”](https://dl.acm.org/doi/pdf/10.1145/3593013.3594007) Bell et al. (2023)[^6] show that if fairness metrics are treated as approximate rather than exact constraints, many models can satisfy multiple fairness criteria simultaneously. Using analytical arguments and experiments, the authors argue that the impossibility theorem is less restrictive in practice, and approximate fairness along multiple metrics is often achievable.

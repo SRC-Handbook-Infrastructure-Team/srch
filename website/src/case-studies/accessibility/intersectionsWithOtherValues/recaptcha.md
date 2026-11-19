@@ -1,5 +1,5 @@
 ---
-title: "Case Studies: Improved CAPTCHA Techniques"
+title: "Case Study: Improved CAPTCHA Techniques"
 tags: ["accessibility", "intersectionsWithOtherValues"]
 ---
 

@@ -1,4 +1,5 @@
 ---
+type: sidebar
 title: "Familiar Case Studies: Transcripts and High-Contrast Displays"
 tags: ["accessibility", "whatIsAccessibility"]
 ---

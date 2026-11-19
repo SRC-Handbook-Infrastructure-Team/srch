@@ -313,7 +313,18 @@ a substantial amount of work, so we're skipping it for right now-->
 ## Sidebar
 
 explicit-tacit-implicit:
-CaseStudy: privacy/consent/explicit-tacit-implicit
+Heading: Sidebar: Explicit, Tacit, or Implicit
+To illustrate, consider what explicit, tacit, and implicit consent might look like when interacting with cookies:
+
+- When a user opens webpage A, a banner appears asking if they want to opt in to third-party cookies. By selecting the ‘yes’ option they are explicitly consenting to such tracking.
+
+- When a user opens a webpage B, a banner appears asking if they want to opt out of third-party cookies. By not unchecking the pre-selection ‘yes’ option, they are tacitly consenting to such tracking.
+
+- When a user opens webpage C, no banner appears. The footer at the bottom of the page says that by browsing the website they are agreeing to the terms available at the provided link. Buried in these terms is a provision stating that third-party cookies are employed. By continuing to use the website, whether or not the user has read the terms, they are tacitly consenting to such tracking.
+
+For more information about what cookies are and how they work, check out the article “[Understanding Cookies in Web Browsers](https://www.geeksforgeeks.org/websites-apps/understanding-cookies-in-web-browsers/).”
+
+To learn more about opt-in and opt-out consent in the context of digital privacy, see the article “[What is Opt-Out and Opt-In Consent?](https://www.datagrail.io/blog/data-privacy/opt-out-and-opt-in-consent-explained/)” by DataGrail.
 
 warren-and-brandeis:
 Heading: Note: Warren and Brandeis
@@ -328,20 +339,27 @@ Heading: Note: Applying FRIES to Digital Consent
 The Consentful Tech Project, an initiative of Allied Media Projects, also applies FRIES to digital consent. You can check out their version at [ConsentfulTech.io](https://www.consentfultech.io/).
 
 university-id-cards-and-mandatory-data-sharing:
-CaseStudy: privacy/consent/university-id-cards-and-mandatory-data-sharing
+Heading: Sidebar: University ID Cards and Mandatory Data Sharing
+Conditionality undermines one’s ability to freely give consent because one must agree to all the terms or else not use the product or service, which is unrealistic in the absence of true alternatives.
+
+For example, university students access all sorts of essentials—like housing, dining, and healthcare—via their ID cards. Receiving an ID card and unlocking this access is conditional upon agreement to certain data processing and sharing by the university. Consent is take-it-or-leave-it as there is no option to enroll as a student without assenting to the university’s terms. Since most institutions have similar terms, the option to attend a different school does not provide a student with meaningful freedom of choice.
 
 withdrawing-consent-and-removing-data:
 Heading: Note: Withdrawing Consent and Removing Data
 There is no universally-accepted definition of reversing consent. Different jurisdictions, industries, and data processors take different stances on what should happen when a user withdraws consent. An example of a lower standard is not using research participants’ data for future studies, while an example of a higher standard is the right to erasure (also called the ‘right to be forgotten’) encoded in [GDPR Article 17](https://gdpr.eu/article-17-right-to-be-forgotten/).
 
 changing-privacy-preferences-in-family-content-and-digital-identity:
-CaseStudy: privacy/consent/changing-privacy-preferences-in-family-content-and-digital-identity
+Heading: Sidebar: Changing Privacy Preferences in Family Content and Digital Identity
+One recent trend in users’ preferences is growing opposition to ‘mommy bloggers,’ family vloggers, and other parent influencers who publicly share details of their children’s lives. As explored in the article “[Influencer Parents and The Kids Who Had Their Childhood Made Into Content](https://www.teenvogue.com/story/influencer-parents-children-social-media-impact),” some content creators are changing course and not posting their kids anymore after learning, sometimes firsthand, about [the risks ‘sharenting’ poses](https://www.newyorker.com/culture/cultural-comment/instagram-facebook-and-the-perils-of-sharenting). For further reading, check out this [blog post](https://www.laurenbeechingpr.com/blog/is-family-vlogging-on-its-way-out-the-ethical-dilemma-of-monetising-childhood) examining consent and the ethics of family vlogging.
+
+Another example of user preferences shifting due to privacy and safety concerns is a transgender person wanting to erase their pre-transition digital footprint to avoid being outed or discriminated against. The articles “[Taking Control of Your Digital Identity](https://translifeline.org/taking-control-of-your-digital-identity/)” by Trans Lifeline and “[Standing Up for LGBTQ+ Digital Safety this International Day Against Homophobia](https://www.eff.org/uk/deeplinks/2025/05/standing-lgbtq-digital-safety-international-day-against-homophobia?language=uk)” from the Electronic Frontier Foundation (EFF) offer digital harm prevention tips and resources.
 
 firefox-and-zoom-privacy-policy-changes:
-CaseStudy: privacy/consent/firefox-and-zoom-privacy-policy-changes
+Heading: Sidebar: Firefox and Zoom Privacy Policy Changes
+Mozilla and Zoom are two data processors that recently received public backlash for changing their products’ Terms of Service. Both the [Mozilla Firefox](https://consumerrights.wiki/w/Firefox_introduces_TOS) and [Zoom](https://themarkup.org/hello-world/2023/08/12/this-is-what-happens-when-people-start-actually-reading-privacy-policies) examples concern policy updates that left the door open for training artificial intelligence (AI) on user data.
 
 clickwrap-browsewrap-shrinkwrap:
-Heading: Note: Clickwrap, Browsewrap, and Shrinkwrap
+Heading: Sidebar: Clickwrap, Browsewrap, and Shrinkwrap
 **Clickwrap** requires a user to click a button, check box, or link to agree to a website or software’s terms of service. Those terms may or may not be displayed in full for the user to peruse before consenting and may be structured as opt-in or opt-out.
 
 **Browsewrap** is a tacit consent mechanism whereby users are presumed to agree to a website’s terms of service simply by browsing the site.
@@ -349,14 +367,15 @@ Heading: Note: Clickwrap, Browsewrap, and Shrinkwrap
 **Shrinkwrap**, like browsewrap, is a tacit consent mechanism but one that applies to physical products (e.g., data or software on discs). A shrinkwrap agreement considers the opening of the package consent to the terms of service attached, even if those terms are not accessible without opening the package. See the article “[Clickwrap vs Browsewrap vs Shrinkwrap](https://privacyterms.io/terms/clickwrap-vs-shrinkwrap-vs-browsewrap/)” for an in-depth comparison.
 
 behavioral-economics:
-Heading: Note: Behavioral Economics
+Heading: Sidebar: Behavioral Economics
 Behavioral economics combines psychology and economics to try to understand why people sometimes act in ways neoclassical economics would consider irrational.[^16] Richard Thaler and Cass Sunstein brought mainstream attention to behavioral economics with their 2008 book [_Nudge: Improving Decisions about Health, Wealth, and Happiness_](https://psycnet.apa.org/record/2008-03730-000). Nudge theory posits that the decision environment, or **choice architecture**, can be intentionally designed to promote certain behaviors. Thaler and Sunstein define a **nudge** as “any aspect of the choice architecture that alters people’s behavior in a predictable way without forbidding any option or significantly changing their economic incentive.”
 
 default-cookie-settings-and-user-consent:
-CaseStudy: privacy/consent/default-cookie-settings-and-user-consent
+Heading: Note: Default Cookie Settings and User Consent
+For instance, a [2019 study](https://doi.org/10.1145/3319535.3354212) on cookies found that most webpage visitors will accept a privacy-invasive default allowing cookies to be set for all purposes (i.e., will not opt out) while less than 0.1% of visitors will opt in to those settings when given the choice.
 
 deceptive-functionality:
-Heading: Note: Dark Pattern Strategies
+Heading: Sidebar: Dark Pattern Strategies
 Dark pattern strategies as defined by [Gray et al. (2018)](https://doi.org/10.1145/3173574.3174108):
 
 - **Nagging** – “a minor redirection of expected functionality that may persist over one or more interactions” (e.g., pop-ups with options to either postpone or accept but not to permanently decline)
@@ -370,7 +389,7 @@ Dark pattern strategies as defined by [Gray et al. (2018)](https://doi.org/10.11
 - **Forced action** – “any situation in which users are required to perform a specific action to access (or continue to access) specific functionality” (e.g., making levels of a mobile game impossible without purchasing power ups)
 
 frameworks-practice:
-Heading: Note: Ethically Aware Design Frameworks
+Heading: Sidebar: Ethically Aware Design Frameworks
 Ethically aware design approaches:
 
 - **Value sensitive design** – a methodological framework for incorporating “both moral and technical imagination” throughout the stages of design[^21]
@@ -384,10 +403,11 @@ Ethically aware design approaches:
 - **Reflective design** – reflection on “the ways in which technologies reflect and perpetuate unconscious cultural assumptions” and the creation of alternatives[^25]
 
 privacy-selling-point:
-CaseStudy: privacy/consent/privacy-selling-point
+Heading: Sidebar: Privacy Features as Selling Points
+Apple regularly highlights its products’ privacy features in marketing materials under the slogan: “Privacy. That’s iPhone.” [A 2022 advertisement](https://www.forbes.com/sites/kateoflahertyuk/2022/05/25/apple-slams-facebook-and-google-with-bold-new-privacy-ad/) depicts a user’s data on auction—until the protagonist activates ‘Mail Privacy Protection.’ [A series of billboards](https://www.dandad.org/work/d-ad-awards-archive/privacy-thats-iphone) in 2023 show people holding up iPhones to cover their faces. And in 2024, Apple released [a two-minute Hitchcockian film](https://lbbonline.com/news/apples-privacy-features-on-iphone-fend-off-bird-like-surveillance-cameras-in-fantastical-film) in which bird-like security cameras hunt people’s browsing data before iPhone users open Safari, causing the cameras to explode in midair.
 
 privacy-add-on:
-Heading: Note: Privacy as an Optional, Paid Add-On
+Heading: Sidebar: Privacy as an Optional, Paid Add-On
 Some companies have business models wherein users must purchase the right to control how their data is treated. You may hear such models referred to as **‘pay-for-privacy,’ ‘consent-or-pay,’** or **‘freemium pricing’** (from the words ‘free’ and ‘premium’). In her [Columbia Law Review article](https://www.columbialawreview.org/content/paying-for-privacy-and-the-personal-data-economy/), Stacy-Ann Elvy argues that pay-for-privacy models “facilitate the transformation of privacy into a tradable product, may engender or worsen unequal access to privacy, and could further enable predatory and discriminatory behavior.” In [comments to the UK’s Information Commissioner's Office (ICO)](https://epic.org/documents/epic-comments-to-uk-ico-call-for-views-on-consent-or-pay-business-models/), EPIC asserts, “Consent is a facially invalid basis for processing data under ‘consent or pay’ business models.” Other authors explore [the move to paid subscriptions on social networks](https://www.techpolicy.press/pay-or-okay-the-move-to-paid-subscriptions-on-social-networks/?ref=theethicaltechdigest.org#) and [what freemium pricing looks like in the realm of generative AI](https://www.safehire.ai/blog-posts/free-ai-versus-paid-ai-is-your-data-really-safe-what-you-need-to-know).
 
 personal-data-removal:
@@ -400,16 +420,29 @@ Heading: Note: Virtual Private Networks (VPNs)
 VPNs work by encrypting the user’s data and routing their internet connection through a remote server, masking their real IP address and location. The Center for Democracy and Technology (CDT) offers a helpful [primer](https://cdt.org/insights/techsplanations-part-5-virtual-private-networks/) on VPNs and how they relate to privacy.
 
 microsoft-security-and-privacy-commitments:
-CaseStudy: privacy/consent/microsoft-security-and-privacy-commitments
+Heading: Sidebar: Microsoft's Security and Privacy Commitments
+Microsoft, for example, has [instructed its employees to prioritize security](https://www.thurrott.com/microsoft/306687/microsoft-asks-all-of-its-employees-to-prioritize-security) and offers extensive resources on data privacy through the [Microsoft Trust Center](https://www.microsoft.com/en-us/trust-center/privacy).
+
+It should be noted that with for-profit companies, it is nearly impossible to disentangle motivations rooted in brand image and profit from those rooted in genuine concern for user privacy.
 
 non-profit-initiatives:
-CaseStudy: privacy/consent/non-profit-initiatives
+Heading: Sidebar: Non-Profit Initiatives
+**The Tor Project**, established as a nonprofit in 2006, was established to maintain development of the Tor network. Tor is an acronym of ‘The Onion Router.’ **Onion routing** protects users’ privacy by directing their internet traffic through multiple servers and encrypting it at each step. Click the links to learn more about The Tor Project’s [history](https://www.torproject.org/about/history/), [principles](https://blog.torproject.org/tor-social-contract/), and [plans for advancing digital rights in 2026](https://blog.torproject.org/advancing-digital-rights-in-2026/).
+
+The **Open Source Initiative** (OSI) was formed in 1998 to promote “development based on the sharing and collaborative improvement of software source code.” Open source products are potentially subject to high levels of public scrutiny, which encourages good privacy-respecting behavior by developers. You can read more about the history of OSI [here](https://opensource.org/about/history-of-the-open-source-initiative).
+
+[**Signal**](https://signal.org/) is an encrypted messaging app funded through grants and donations and based on open source code. It is designed to minimize data collection and protect user metadata.
 
 browser-extensions:
-CaseStudy: privacy/consent/browser-extensions
+Heading: Sidebar: Browser Extensions
+Browser extensions are software add-ons that offer a specific functionality or feature within a web browser.
+
+A popular type of browser extension are ad blockers, which prevent advertisements from appearing when users load webpages. [Privacy Badger](https://privacybadger.org/), from the digital rights nonprofit Electronic Frontier Foundation (EFF), specifically blocks trackers and ads that violate user consent with the goal of incentivizing advertisers to adopt better privacy practices.
+
+Daniel C. Howe and Helen Nissenbaum have created several browser extensions to subvert the web tracking ecosystem. With Vincent Toubiana they developed TrackMeNot, which obfuscates a user’s search history by automatically adding random “ghost queries.” With Mushon Zer-Aviv they developed AdNauseam, which ‘clicks’ every ad behind the scenes to make engagement analytics useless. For more on [TrackMeNot](https://www.trackmenot.io/), see [Howe and Nissenbaum’s chapter](https://nissenbaum.tech.cornell.edu/papers/D.Howe_TrackMehot.pdf) in _Lessons from the Identity Trail_ (2008). For more on [AdNauseam](https://adnauseam.io/), check out the article “[Engineering Privacy and Protest: A Case Study of AdNauseam](https://nissenbaum.tech.cornell.edu/papers/EngineeringPrivacyandProtest-AdNauseam.pdf)” or watch [Nissenbaum’s 2019 talk](https://www.youtube.com/watch?v=vZpu3UrGeZg) at the Simons Institute for the Theory of Computing.
 
 resources-for-avoiding-digital-tracking:
-Heading: Note: Resources for Avoiding Digital Tracking
+Heading: Sidebar: Resources for Avoiding Digital Tracking
 The following are examples of educational resources published by groups or individuals interested in helping people take control of their digital privacy:
 
 - The research and organizing initiative [Our Data Bodies](https://www.odbproject.org) offers the [_Digital Defense Playbook: Community Power Tools for Reclaiming Data_](https://www.odbproject.org/wp-content/uploads/2019/03/ODB_DDP_HighRes_Single.pdf).
@@ -430,7 +463,7 @@ Heading: Note: Advocacy for a US Data Protection Agency
 The Electronic Privacy Information Center (EPIC) explains the motivations behind its campaign for an American data protection agency in the article “[The U.S. Urgently Needs a Data Protection Agency](https://epic.org/campaigns/dpa/).”
 
 data-protection-agencies:
-Heading: Note: Data Protection Agencies Around the World
+Heading: Sidebar: Data Protection Agencies Around the World
 
 You can read more about the missions and contributions of select federal data protection agencies at their English-language websites linked below:
 
@@ -447,10 +480,13 @@ Heading: Note: Brussels Effect
 To learn more about the Brussels effect, see the following reports: “[The Brussels Effect and the GDPR: EU Institutions as Catalysts for Global Data Protection Norms](https://edpi.eu/brussels-effect)” from the European Digital Policy Initiative (EDPI) and “[Mapping the Brussels Effect: The GDPR Goes Global](https://cepa.org/comprehensive-reports/mapping-the-brussels-effect-the-gdpr-goes-global/)” from the Center for European Policy Analysis (CEPA).
 
 california-effect:
-CaseStudy: privacy/consent/california-effect
+Heading: Sidebar: California Effect
+The [California Consumer Privacy Act of 2018 (CCPA)](https://oag.ca.gov/privacy/ccpa) and its 2020 expansion through the (CPRA) currently comprise the most stringent digital privacy laws in the US. For a summary of California’s recently passed privacy legislation, check out [this blog post](https://www.insideprivacy.com/state-privacy/california-enacts-new-privacy-laws/).
+
+Legal experts consider California ‘the one to watch’ in the realm of [state privacy regulation](https://www.squirepattonboggs.com/insights/publications/2025-state-privacy-roundup-key-trends-and-california-developments-to-watch-in-2026/). For instance, California jurisprudence allows consumers to opt out of websites selling or sharing personal information using an automated signal, which has spurred the development of a [Global Privacy Control (GPC) specification](https://globalprivacycontrol.org). The development is a collaboration between privacy experts, large media companies, and non-profit organizations. The GPC specification is intended to replace the now-deprecated [Do Not Track (DNT)](https://en.wikipedia.org/wiki/Do_Not_Track) HTTP header field.[^30]
 
 non-governmental-privacy-watchdogs:
-Heading: Note: Non-Governmental Privacy Watchdogs
+Heading: Sidebar: Non-Governmental Privacy Watchdogs
 
 The following are examples of prominent NGOs that function as watchdogs for digital consent:
 
@@ -471,7 +507,7 @@ Heading: Note: The UN Special Rapporteur on Privacy
 The [UN Special Rapporteur on the right to privacy](https://www.ohchr.org/en/special-procedures/sr-privacy) is an independent expert mandated to monitor, investigate, and report on privacy violations worldwide while advising governments on aligning their laws with international human rights standards.
 
 media-outlets:
-Heading: Note: Media Watchdogs for Digital Privacy
+Heading: Sidebar: Media Watchdogs for Digital Privacy
 The following are examples of media watchdogs in digital privacy:
 
 - [_404 Media_](https://www.404media.co/) is a reporter-owned investigative site that provides on-the-ground reporting on the tools used by data brokers, police, and hackers to bypass privacy protections and exploit user data.
@@ -480,7 +516,7 @@ The following are examples of media watchdogs in digital privacy:
 - [_WIRED_](https://www.wired.com/tag/privacy/) is a leading global publication and mainstream watchdog that provides deep-dive reporting and cultural analysis on technology and the risks of the digital age.
 
 independent-journalists:
-Heading: Note: Journalists Investigating Digital Privacy
+Heading: Sidebar: Journalists Investigating Digital Privacy
 
 - [Julia Angwin](https://juliaangwin.com), co-founder of [_The Markup_](https://themarkup.org/) and founder of [_Proof News_](https://www.proofnews.org), is known as a pioneer in algorithmic auditing and has developed forensic tools to expose how companies track users across the web.
 - [Joseph Cox](https://www.404media.co/author/joseph-cox/), co-founder of [_404 Media_](https://www.404media.co/), tracks the ‘gray market’ of location data and exposes how data brokers sell sensitive user info to law enforcement and government agencies.
@@ -491,7 +527,8 @@ Heading: Note: Journalists Investigating Digital Privacy
 - [Kim Zetter](https://en.wikipedia.org/wiki/Kim_Zetter) is a forensic investigative reporter who breaks stories on the intersection of cybersecurity and national security.
 
 gamestation-april-fools-prank-and-unread-terms:
-CaseStudy: privacy/consent/gamestation-april-fools-prank-and-unread-terms
+Heading: Note: Gamestation’s April Fools’ Prank and Unread Terms
+As an April Fools’ Day joke, UK videogame retailer Gamestation changed its terms and conditions so that “all of the 7500 people who bought from Gamestation online on 1 April 2010 effectively consented to the sale of their immortal souls.”[^39] See coverage from law firm [Pinsent Masons](https://www.pinsentmasons.com/out-law/news/nobody-reads-terms-and-conditions-its-official) for more.
 
 harms-are-distant:
 Heading: Note: Privacy Myopia and Long-Term Risks
@@ -502,10 +539,11 @@ Heading: Note: Re-Identification and Unanticipated Privacy Risks
 For example, data we once considered de-identified often becomes identifiable because of advances unpredicted at the time of ‘de-identification.’[^42] See the Re-identification primer to learn more.
 
 big-tech-bottom-line:
-CaseStudy: privacy/consent/big-tech-bottom-line
+Heading: Sidebar: Big Tech’s Bottom Line
+Alphabet (parent company of Google), Apple, Meta, and Amazon were fined $7.8 billion in 2025, a sum which, with how much revenue they make, will take them less than a month to pay off. This finding comes from [Proton’s work tracking Big Tech fines](https://proton.me/tech-fines-tracker), a project the group taglines “Big Tech, small consequences.”
 
 consent-theater:
-Heading: Note: Consent Theater
+Heading: Sidebar: Consent Theater
 “Consent theater” is a variation on the term “security theater,” coined by privacy and computer security specialist Bruce Schneier in his 2003 book _Beyond Fear: Thinking Sensibly About Security in an Uncertain World_. Security theater refers to the practice of implementing toothless security procedures that give the appearance of improved safety. It is commonly used in reference to airport security as operated by the United States Transportation Security Administration (TSA). The term “consent theater” gained traction in 2021 through a [conference paper](https://doi.org/10.1145/3411763.3451230) by a team from the CISPA Helmholtz Center for Information Security and a [blog post](https://onezero.medium.com/consent-theater-a32b98cd8d96) by author and activist Cory Doctorow.
 
 privacy-nihilism:
@@ -513,7 +551,8 @@ Heading: Note: Privacy Nihilism
 Professor Ian Bogost explores the topic in his article “[Welcome to the Age of Privacy Nihilism](https://www.theatlantic.com/technology/archive/2018/08/the-age-of-privacy-nihilism-is-here/568198/)” published in _The Atlantic_ in 2018.
 
 removing-personal-data-from-data-broker-sites:
-CaseStudy: privacy/consent/removing-personal-data-from-data-broker-sites
+Heading: Note: Removing Personal Data from Data Broker Sites
+In [this article](https://www.consumerreports.org/electronics/personal-information/i-tried-to-get-my-name-off-peoplesearch-sites-it-was-nearly-a0741114794/) for _Consumer Reports_, Mara Hvistendahl describes the “herculean task” of trying to remove herself from data broker and people-search sites.
 
 privacy-and-socioeconomic-status:
 Heading: Note: Privacy and Socioeconomic Status
@@ -524,7 +563,10 @@ For further reading on the intersection between privacy and socioeconomic status
 - [_The Poverty of Privacy Rights_](https://www.sup.org/books/law/poverty-privacy-rights) (2017) – book by Khiara M. Bridges, Professor of Law and Anthropology at Boston University
 
 workplace-surveillance-and-employee-consent:
-CaseStudy: privacy/consent/workplace-surveillance-and-employee-consent
+Heading: Sidebar: Workplace Surveillance and Employee Consent
+The 2021 report “[The Constant Boss: Work Under Digital Surveillance](https://datasociety.net/wp-content/uploads/2021/05/The_Constant_Boss.pdf)” by Aiha Nguyen, director of _Data & Society’s_ Labor Futures Program, examines the consent-related issues with workplace surveillance, particularly of low-wage and hourly workers.
+
+A member of United for Respect, representative of the retail worker advocacy group, told Aiha Nguyen that Walmart managers asked employees to download an app on their personal devices to check inventory and scan misshelved items, neglecting to mention that the app requires camera access and location services, which are constantly active by default.[^47]
 
 smart-home-devices:
 Heading: Note: Tenant Privacy in Smart Homes
@@ -535,10 +577,15 @@ Heading: Note: DNA Testing and Shared Privacy
 Widely available DNA testing, including through direct-to-consumer services like 23andMe, raises challenging questions about individual and group privacy. If you are interested in exploring this topic, Martin Gomberg’s IAPP opinion piece (“[Privacy laws, ethics and the conundrum of DNA](https://iapp.org/news/a/privacy-laws-ethics-and-the-conundrum-of-dna-2)”) and Ethan Magistro’s _Princeton Legal Journal Forum_ article (“[It’s Not Just Me, It’s Also You: How Shared DNA Complicates Consent](https://legaljournal.princeton.edu/wp-content/uploads/sites/826/2024/04/1-Prin.L.J.F.-19.pdf)”) are good starting points.
 
 social-media-ecosystems:
-CaseStudy: privacy/consent/social-media-ecosystems
+Heading: Sidebar: Social Media Ecosystems
+“In a digital age, individual consent is flawed and ineffectual when protected class data and social profiles can be easily inferred via our social networks,” writes complex systems researcher Juniper Lovato.[^49]
+
+[A 2010 study](https://doi.org/10.1145/1718487.1718519) of college students’ Facebook profiles found that “multiple attributes can be inferred globally when as few as 20% of the users reveal their attribute information.”[^50] More recently, [a 2019 study](https://doi.org/10.1038/s41562-018-0510-5) out of the University of Vermont concluded “that 95% of the potential predictive accuracy for an individual is achievable using their social ties only, without requiring that individual’s data.”[^51]
+
+Facebook has consistently taken advantage of consent by association. In the infamous Cambridge Analytica incident, “users took surveys that captured their data and, if they had not adjusted their privacy settings, data from users’ friends and contacts.”[^52] Around the same time, the phenomenon of Facebook **shadow profiles** gained attention. The _Vox_ article “[Facebook collects data on you even if you don’t have an account](https://www.vox.com/2018/4/20/17254312/facebook-shadow-profiles-data-collection-non-users-mark-zuckerberg)” explains how and why Facebook engages in the practice.
 
 human-subjects:
-Heading: Note: Group Privacy in Human Subjects Research
+Heading: Sidebar: Group Privacy in Human Subjects Research
 **Positive externalities** in human subjects research (i.e., spillover effects through which we learn about individuals or groups beyond the study population) are nothing new. In many cases, the whole point of the research endeavor is learning about people beyond those who consented to be studied. The problem identified by scholars like A. Michael Froomkin is that, in the era of **Big Data** and advanced **algorithmic learning**, “data derived from a large population can in some circumstances generate particularized predictions about small populations, or even individuals, outside the study group.”[^53] This has been referred to as the ‘**tyranny of the minority**,’ explained by Solon Barocas and Helen Nissenbaum as a situation in which “the volunteered information of the few can unlock the same information about the many.”[^54]
 
 To learn more, check out the article “[Predictive privacy: Collective data protection in the context of artificial intelligence and big data](https://doi.org/10.1177/20539517231166886)” by Rainer Mühlhoff.
@@ -546,22 +593,30 @@ To learn more, check out the article “[Predictive privacy: Collective data pro
 The Spanish Data Protection Agency (AEPD) offers a helpful [primer](https://www.aepd.es/en/prensa-y-comunicacion/blog/group-privacy) on the concept of **group privacy**.
 
 hidden-data-collection-and-iot:
-Heading: Note: Hidden Data Collection and the Internet of Things
+Heading: Sidebar: Hidden Data Collection and the Internet of Things
 Back in 2013, Ewa Luger and Tom Rodden described living in an “era of ubiquity” when it came to **smart environments**. Like other researchers, they were concerned with data captured “below the line of user visibility.”[^55] This is highly relevant when considering **Internet of Things (IoT) devices**, physical objects equipped to sense and share information across networks. No version of consent—explicit, tacit, or implicit—is valid if people are unaware they are being tracked.
 
 The Office of the Victorian Information Commissioner (OVIC) in Australia has a helpful primer called “[Internet of Things and Privacy – Issues and Challenges](https://ovic.vic.gov.au/privacy/resources-for-organisations/internet-of-things-and-privacy-issues-and-challenges/).” Another useful reference may be the Data & Society Research Institute’s [comments](https://datasociety.net/pubs/dcr/Data&Society_NTIA-comments_May2015.pdf) to the US National Telecommunication and Information Administration (NTIA) on cybersecurity in the digital ecosystem.
 
 children:
-CaseStudy: privacy/consent/children
+Heading: Sidebar: Children’s Capacity to Consent and Parental Sharing
+Meaningful consent requires the consenter to have the appropriate cognitive capacity to engage in the decision-making process. Therefore, children categorically cannot provide valid consent. However, in practice, “whether legally or illegally, it has been trivially easy to circumvent the consent of **legally incapacitated** minors in ways that have led to serious financial and even physical harm.”[^56]
+
+To learn more, check out the [resources](https://epic.org/issues/data-protection/childrens-privacy/) the Electronic Privacy Information Center (EPIC) provides on children’s privacy.
+
+Individuals, including family members, frequently violate children’s consent by posting content of and about them online. The article “[Influencer Parents and The Kids Who Had Their Childhood Made Into Content](https://www.teenvogue.com/story/influencer-parents-children-social-media-impact)” highlights some examples.
 
 community-privacy-reviews-with-tosdr:
-CaseStudy: privacy/consent/community-privacy-reviews-with-tosdr
+Heading: Note: Community Privacy Reviews with ToS;DR
+For example, [Terms of Service; Didn’t Read (ToS;DR)](https://tosdr.org/en/), founded by attorney Hugo Roy, programmer Michiel de Jong, and web designer Jan-Christoph Borchardt in 2012, is a community project that grades the privacy practices of major websites, apps, and services.
 
 detecting-privacy-violations-with-webxray:
-CaseStudy: privacy/consent/detecting-privacy-violations-with-webxray
+Heading: Note: Detecting Privacy Violations with webXray
+For example, the [webXray Privacy Search Engine](https://webxray.ai/) uses proprietary machine learning models to support legal and compliance professionals in identifying and addressing privacy violations.
 
 automating-privacy-preferences-and-consent:
-CaseStudy: privacy/consent/automating-privacy-preferences-and-consent
+Heading: Sidebar: Automating Privacy Preferences and Consent
+The [Usable Privacy Policy Project](https://usableprivacy.org) and the [Personalized Privacy Assistant Project](https://privacyassistant.org) are two initiatives that have attempted to semi-automate digital consent. Back in 2018, the Usable Privacy Policy Project was able to match 80% of users to a “privacy profile” that aligned with their actual privacy choices; just 6% of users changed their settings from what the automated tool selected for them.[^59] The Personalized Privacy Assistant Project involves multiple research areas including applications for the **Internet of Things (IoT)**, modeling privacy preferences, and transparency for **Big Data**.
 
 secondary-data-use:
 Heading: Note: Secondary Data Use
@@ -584,7 +639,8 @@ Heading: Note: Two-Way Communication and Collaborative Consent
 Enabling two-way communication between subjects and investigators is a step towards reducing the power disparities that have historically existed between these groups. Coupled with greater bargaining power for potential participants, two-way communication could make the digital consent process less like an ultimatum and more like a negotiation. This is consistent with **collaborative consent** as described by Paul Bernal.[^64]
 
 all-of-us-consent-comprehension-checks:
-CaseStudy: privacy/consent/all-of-us-consent-comprehension-checks
+Heading: Note: Consent Comprehension Checks in All of Us
+The National Institutes of Health (NIH) [All of Us Research Program](https://allofus.nih.gov) implements this kind of competency check in an attempt to ensure individuals consenting to contribute data have the cognitive capacity to make an informed and engaged decision. Check out [All of Us’ description](https://allofus.nih.gov/article/all-us-consent-process) of their consent process or [this assessment](https://pubmed.ncbi.nlm.nih.gov/33275082/) published in the journal _AJOB Empirical Bioethics_ to learn more.
 
 distributed-consent:
 Heading: Note: Distributed Consent
@@ -612,7 +668,7 @@ Heading: Note: Balancing Privacy and Statistical Usability
 Economists Ian M. Schmutte and Lars Vilhuber provide an overview of balancing privacy and usability in their [chapter](https://admindatahandbook.mit.edu/book/v1.1/discavoid.html) of the _Handbook on Using Administrative Data for Research and Evidence-based Policy_ published by the Massachusetts Institute of Technology. The work of the [United States Census Bureau](https://www.census.gov/about/policies/privacy/statistical_safeguards.html) is an excellent case study of how SDL techniques are applied to protect individual identities while still delivering valuable demographic insights.
 
 coarsening:
-Heading: Note: Coarsening
+Heading: Sidebar: Coarsening
 For example, shifting the scale of analysis from a census tract to a larger geographic area such as a county or state makes it more difficult to identify someone based on details like their month and day of birth. It is common to **top code** or **bottom code** entries beyond a certain threshold into a single category (e.g., ‘90 years or older’) when values on one or both extremes are rare.[^71]
 
 One way to formalize such indistinguishability is **k-anonymity**, which requires that the values of each individual record released match at least *k*−1 other records from the batch. To learn more about k-anonymity, check out Latanya Sweeney’s paper “[Achieving K-Anonymity Privacy Protection Using Generalization and Suppression](https://doi.org/10.1142/s021848850200165x)” (2002).
@@ -630,18 +686,19 @@ Heading: Note: Choice Architecture and Privacy Nudges
 See the [‘Consent in Practice’](#consent-in-practice) section for more background on behavioral economics, choice architecture, nudges, and dark patterns. Alessandro Acquisti is a leading scholar on the digital privacy applications of behavioral economics. His articles “[Nudging Privacy: The Behavioral Economics of Personal Information](https://doi.org/10.1109/MSP.2009.163)” (2009) and “[Nudges for Privacy and Security: Understanding and Assisting Users’ Choices Online](https://doi.org/10.1145/3054926)” (2017) are recommended reading on the topic.
 
 personalized-scenarios-in-permissions-dialogues:
-CaseStudy: privacy/consent/personalized-scenarios-in-permissions-dialogues
+Heading: Sidebar: Incorporating Personalized Scenarios into Permissions Dialogues
+Marian Harbach and colleagues from the Usable Security and Privacy Lab at Leibniz University Hannover found that people made more privacy-conscious choices when presented with a Google Play Store permissions dialogue that told users in text that the app could see and delete their photos and showed a random selection of images from the user’s camera roll to illustrate this point. For the full details of their experiment, see their paper “[Using Personal Examples to Improve Risk Communication for Security and Privacy Decisions](http://dx.doi.org/10.1145/2556288.2556978)” (2014).
 
 tradeoffs:
 Heading: Note: Privacy Trade-Offs
 [The Privacy Tradeoffs](/privacy/privacyTradeoffs) primer explores in depth the issue of balancing privacy against other goods.
 
 scientific-and-medical-data-sharing:
-Heading: Note: Data Sharing for Scientific and Medical Research
+Heading: Sidebar: Data Sharing for Scientific and Medical Research
 Some scientists believe data sharing for research purposes should be non-optional since advancing human health is in the public interest, and they propose strong anti-discrimination laws to safeguard individuals’ privacy.[^76] One issue such a proposal addresses is **consent bias**, a hindrance to generalizability which occurs because people who consent to participate in studies are almost always systematically different from those who do not consent to participate.[^77] These ideas are explored in the _New York Times_ article “[Balancing Privacy With Data Sharing for the Public Good](https://www.nytimes.com/2021/02/19/business/privacy-open-data-public.html)” by Harvard economist David Deming.
 
 contextual-integrity:
-Heading: Note: Contextual Integrity
+Heading: Sidebar: Contextual Integrity
 For an overview of contextual integrity, watch and/or read Voices of VR’s “[Primer on the Contextual Integrity Theory of Privacy with Philosopher Helen Nissenbaum](https://voicesofvr.com/998-primer-on-the-contextual-integrity-theory-of-privacy-with-philosopher-helen-nissenbaum/)”.
 
 Information flow control (IFC) models are one way of operationalizing the tenets of contextual integrity, and some cybersecurity researchers are working on systems that enable more nuanced control. The 2024 paper “[Sesame: Practical End-to-End Privacy Compliance with Policy Containers and Privacy Regions](https://doi.org/10.1145/3694715.3695984)” from Brown’s Efficient and Trustworthy Operating Systems (ETOS) Group is an example of such work.

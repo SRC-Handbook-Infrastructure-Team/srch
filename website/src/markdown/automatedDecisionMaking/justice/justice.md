@@ -165,11 +165,12 @@ Heading: Note: Data Colonialism
 Data colonialism as defined by Nick Couldry and Ulises Mejias in their book _The Costs of Connection_ is “process by which governments, non-governmental organizations and corporations claim ownership of and privatize the data that is produced by their users and citizens.” For further reading and watching, see Professor Nick Couldry’s [explanation](https://www.lse.ac.uk/lse-player/what-is-data-colonialism) of data colonialism and how it shows up in tech practices.
 
 hegemonic-definitions-of-accuracy:
-Heading: Note: Hegemonic Definitions of Accuracy
+Heading: Sidebar: Hegemonic Definitions of Accuracy
 Hegemonic definitions of accuracy or epistemological hegemony refer to situations in which one dominant group’s standards for what counts as true, credible, valid, or “accurate” are treated as neutral and universal, while other ways of knowing or other speakers are discounted. In practice, this means that knowledge is judged not only by evidence, but also by who is speaking, which social perspective is treated as authoritative, and which histories of power shape credibility. An example would be an AI or institutional system that treats mainstream, Western, bureaucratic, or majority-group data categories as the most “accurate” way to describe reality, while dismissing the lived testimony of marginalized people or ignoring Indigenous and community-based understandings. For more information and discussion on this topic, see the “[Round Table: Epistemic Justice](https://youtu.be/S0uQ534Ox9g?si=4TRzMoARVxGvEbZQ)” from the Stanford Humanities Center.
 
 indigenous-data-sovereignty-in-language-ai:
 CaseStudy: automatedDecisionMaking/justice/indigenous-data-sovereignty-in-language-ai
 
 water-use-and-ai-data-centers:
-CaseStudy: automatedDecisionMaking/justice/water-use-and-ai-data-centers
+Heading: Sidebar: Water Use and AI Data Centers
+[Several U.S. cities](https://andthewest.stanford.edu/2025/thirsty-for-power-and-water-ai-crunching-data-centers-sprout-across-the-west/)—including Phoenix, Las Vegas, and The Dalles, Oregon—reported significant community conflict over the water consumption of hyperscale data centers used to train and host large AI models. Public records revealed that some centers used billions of gallons of potable water per year for cooling, disproportionately affecting local drought-prone or low-income regions. This case illustrates how AI infrastructure can produce environmental injustice by placing ecological burdens on communities with limited political power, while the benefits flow primarily to distant corporate and global users.

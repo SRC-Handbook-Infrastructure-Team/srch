@@ -139,28 +139,31 @@ Heading: Note: Surveillance Capitalism
 The term “surveillance capitalism” was coined by Shoshana Zuboff. Zuboff uses the term to refer to a new economic model in which corporations claim ownership “of private human experience as free raw material for translation into behavioral data.”[^15] We can see how the social media example fits into this framework: User engagement is the “raw material” used by the platform to create behavioral models that predict users’ future purchases.
 
 sleep-apnea-devices-and-insurance-providers:
-CaseStudy: privacy/dataOwnershipSurveillanceCapitalism/sleep-apnea-devices-and-insurance-providers
+Heading: Note: Sleep Apnea Devices and Insurance Providers
+In 2018, people with sleep apnea who use breathing machines discovered the machines were secretly sending reports detailing their sleep quality and usage of the machine to their insurance providers, and even that their insurers could use this information to [deny payment](https://www.propublica.org/article/you-snooze-you-lose-insurers-make-the-old-adage-literally-true).[^2]
 
 data-ownership-is-necessary:
-Heading: Note: Is Data Ownership Necessary?
+Heading: Sidebar: Is Data Ownership Necessary?
 In this primer, we assume data ownership exists. An argument can be made that data ownership does not make sense philosophically. This may be because data can depend on multiple people or entities and the contexts in which it is generated, or because some data is deeply personal to data subjects in ways such that we may not feel comfortable assigning ownership rights. One such argument is made by legal scholar Lothar Determann in the article [“No One Owns Data.”](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3123957)[^8]
 
 universal-data-dividends:
-CaseStudy: privacy/dataOwnershipSurveillanceCapitalism/universal-data-dividends
+Heading: Sidebar: Universal Data Dividends
+In 2019, California’s Governor Gavin Newsom delivered a [State of the State Address](https://www.gov.ca.gov/2019/02/12/state-of-the-state-address/),[^9] where he expressed the view that “consumers should also be able to share in the wealth that is created from their data” and announced that he asked his team “to develop a proposal for a new Data Dividend for Californians.” As of 2025, California has no data dividends program. In 2020, Democratic presidential primary candidate Andrew Yang launched a [Data Dividend Project](https://www.datadividendproject.com/aboutus),[^7] which is geared towards protecting individuals from the sharing and sale of their personal data and promises to assist individuals in being paid for the use of their data, should they choose to allow its use. In practice, it functions more like a platform for organizing class action lawsuits than a true data dividend system. It does not prevent companies from misusing data, but rather provides a potential avenue to compensation after the misuse has occurred. The concept of data dividends has existed in public policy spheres for some time now. In California, official discussions of data dividends have centered around proactive policy, while Andrew Yang’s project focuses on legal remedies. Neither of these examples perfectly conforms to the theory of data dividends, which may be influenced by the fact that they exist within the United States legal framework.
 
 user-labor-and-data-ownership:
 Heading: Note: User Labor and Data Ownership
 If the information about the time a user spends viewing the advertisement is taken to be the “unowned resource” in this case, then the user could be said to be doing labor by choosing to watch the advertisement. Under this view, the user would then have some degree of legitimate ownership over the resultant data.
 
 the-data-divide:
-Heading: Note: The Data Divide
+Heading: Sidebar: The Data Divide
 The [data divide](https://www.adalovelaceinstitute.org/report/the-data-divide/)[^1] refers to the idea that there is an unequal relationship between those who are represented by and able to shape data-driven technologies and those who are not. This divide falls roughly along the lines of those who are and are not capable of collecting and managing large quantities of data, and it exists because some lack access to the necessary technology, some lack the knowledge and skills necessary to use digital technologies, and some do not find using digital technologies to be acceptable or comfortable. The existence of the data divide makes it more difficult for some individuals to understand the value of the data they have and bargain accordingly.
 
 health-insurance-market:
-CaseStudy: privacy/dataOwnershipSurveillanceCapitalism/health-insurance-market
+Heading: Sidebar: The Health Insurance Market
+One such example is present in the market for health insurance. Insurance providers find significant value in consumers’ health data, as it enables them to charge consumers based on their expected health costs. For very healthy individuals, this might be attractive as it would promise lower premiums. However, vulnerable individuals (like those who are elderly or chronically ill) might be priced out of the market entirely if the premiums offered to them by health insurance providers are too high for them to afford. This might intuitively feel unfair. Bioethicist David B. Resnik writes about some arguments for and against charging smokers higher health insurance rates in “[Charging Smokers Higher Health Insurance Rates: Is it Ethical?](https://www.thehastingscenter.org/charging-smokers-higher-health-insurance-rates-is-it-ethical/)”,[^14] ultimately concluding that the practice is unethical. However, [some studies](https://onlinelibrary.wiley.com/doi/full/10.1111/rmir.12249)[^6] suggest that banning the use of relevant information on a consumer’s identity may lead to [adverse selection](https://www.investopedia.com/terms/a/adverseselection.asp)[^11] in insurance markets, a process in which prices may rise intolerably high for all consumers.
 
 alternatives-to-capitalist-data-ownership:
-Heading: Note: Alternatives to Capitalist Data Ownership
+Heading: Sidebar: Alternatives to Capitalist Data Ownership
 Some alternatives outside of the capitalist model include:
 
 **Digital Socialism:** James Muldoon discusses the possibility of treating data as a public resource managed by the state or collectives, with profits reinvested in society (e.g., national data funds) in his article ["Data-Owning Democracy or Digital Socialism?"](https://www.tandfonline.com/doi/full/10.1080/13698230.2022.2120737#abstract)[^13] This approach emphasizes equitable access and the elimination of private extraction.

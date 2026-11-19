@@ -212,7 +212,7 @@ A curb cut is the sloped section built into a sidewalk curb to make it easier fo
 For more, please refer to the [Design Processes](/accessibility/designProcesses) primer.
 
 captcha:
-Heading: Note: Why Websites Use CAPTCHAs
+Heading: Sidebar: Why Websites Use CAPTCHAs
 
 CAPTCHAs are typically used to reduce spam, credential stuffing, fake account creation, bulk scraping, and other forms of automated abuse.
 
@@ -223,7 +223,14 @@ Here, the problem is not the security goal itself. Rather, the problem is that m
 Please see [captcha.net](http://www.captcha.net/) for more about CAPTCHAs.
 
 accessibility-is-not-one-size-fits-all:
-CaseStudy: accessibility/intersectionsWithOtherValues/accessibility-is-not-one-size-fits-all
+Heading: Sidebar: Accessibility Is Not Always One-Size-Fits-All
+Accessibility is not always a matter of finding one solution that works for everyone. In some cases, different disabled users may have genuinely conflicting access needs. A feature that improves access for one group may create barriers for another. These are known as **access conflicts**.[^4]
+
+For example, highly detailed screen-reader descriptions intended to make content accessible to blind users may produce overwhelming or inefficient audio output for others. Or, in a more specific example, the sound of a bus's door ramp being lowered to let on a wheelchair user could cause someone with a syncope (fainting) disorder triggered by loud noises to faint, as Hofmann et al. describe from their lives in "[Living Disability Theory: Reflections on Access, Research, and Design.](https://dl.acm.org/doi/10.1145/3373625.3416996)"[^16]
+
+As such, accessibility should not be understood as a single fixed standard or a universal design choice that automatically serves all disabled people equally. Instead, accessible design requires acknowledging trade-offs, offering meaningful alternatives where possible, and ultimately avoiding the assumption that one user profile represents disability as a whole.
+
+As one disability advocate notes, efforts to make something “fully accessible” can become overly prescriptive and may actually end up erasing disabled people whose needs do not fit that model. Indeed, designers should approach it as an ongoing process of negotiating competing access needs with humility and care.[^29]
 
 promote-privacy-protection:
 Heading: Note: Accessible Consent and Privacy Protection

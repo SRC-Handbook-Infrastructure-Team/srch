@@ -72,8 +72,8 @@
     },
     {
       "Identifier": "2.b",
-      "Primer Name": "Understanding Accessibility Standards",
-      "Published": false,
+      "Primer Name": "Accessibility Standards",
+      "Published": true,
       "Section": "Accessibility",
       "Curriculum Objective(s)": "III.b.2"
     },
@@ -312,7 +312,7 @@
     },
     {
       "Identifier": "III.b.2",
-      "Description": "**Identify** opportunities to apply and Implement standards and best practices for accessibility",
+      "Description": "**Identify** opportunities to apply and **Implement** standards and best practices for accessibility",
       "Category": "III. Design and User Experience",
       "Subcategory": "III.b. Accessibility"
     },

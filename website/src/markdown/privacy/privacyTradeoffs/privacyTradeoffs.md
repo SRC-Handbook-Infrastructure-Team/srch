@@ -160,7 +160,8 @@ cointelpro:
 CaseStudy: privacy/privacyTradeoffs/cointelpro
 
 usa-patriot-act:
-CaseStudy: privacy/privacyTradeoffs/usa-patriot-act
+Heading: Sidebar: USA PATRIOT Act
+The USA PATRIOT (Uniting and Strengthening America by Providing Appropriate Tools Required to Intercept and Obstruct Terrorism) Act greatly expanded the government’s surveillance powers following the September 11 attacks in 2001\. These expansions include “roving” wiretaps that allow the government to monitor a suspect’s communications across multiple devices with a single warrant and delayed-notification searches.[^4] For more information, see the [Electronic Privacy Information Center’s overview of the Patriot Act’s surveillance provisions and civil liberty concerns](https://epic.org/issues/surveillance-oversight/patriot-act/).
 
 post-9-11-surveillance-of-muslim-americans:
 CaseStudy: privacy/privacyTradeoffs/post-9-11-surveillance-of-muslim-americans
@@ -181,34 +182,66 @@ For more information on how strong encryption strengthens national, economic, an
 - [Ex-Google engineer convicted of stealing AI secrets](https://www.reuters.com/legal/government/ex-google-engineer-convicted-stealing-ai-secrets-chinese-companies-2026-01-29/)
 
 biometric-authentication-and-faster-checkout:
-CaseStudy: privacy/privacyTradeoffs/biometric-authentication-and-faster-checkout
+Heading: Sidebar: Biometric Authentication and Faster Checkout
+Common examples include fingerprint scanners and Face ID, which allow users to bypass conventional security codes. From 2020 to 2026, [Amazon](https://www.geekwire.com/2026/amazon-is-ending-its-palm-id-system-for-retail-amazon-one-as-it-closes-physical-stores/) allowed individuals to register their palms for payment of goods at Amazon-owned companies. While this technology reduced friction at checkout, it required users to provide sensitive biometric data to a private company, one that is not legally required to handle the information responsibly in the same ways medical providers are.
 
 minimize-customer-search-costs:
-CaseStudy: privacy/privacyTradeoffs/minimize-customer-search-costs
+Heading: Sidebar: Minimizing Customer Search Costs
+In a large-scale field experiment on the Alibaba E-commerce platform, [Sun et al.](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3962157) banned the use of personal data in the homepage recommendation algorithm involving a random sample of 555,800 customers. The researchers observed a sharp decrease in both customer engagement (clickthrough rate and product browsing) and market transactions (sales volume and amount), ultimately finding purchases fell by 81%.
 
 network-effects-and-reluctant-social-media-use:
-CaseStudy: privacy/privacyTradeoffs/network-effects-and-reluctant-social-media-use
+Heading: Sidebar: Network Effects and Reluctant Social Media Use
+One potential example of this is examined by Cass R. Sunstein in his paper “Barbies, Ties, and High Heels: Goods That People Buy But Wish Did Not Exist.”[^3] He posits that when people are willing to demand payment to give up a good but would also pay to eliminate it, this suggests that people would prefer that such a good did not exist at all, but if it does exist, they would prefer to have access to it.
+
+For example, research by Leonardo Bursztyn and collaborators found that users would need to _be paid_ $59 to individually deactivate TikTok for a month.[^7] However, users would simultaneously _pay_ $28 to have _all of the world_, including themselves, deactivate TikTok for a month. Therefore, one such explanation for the privacy paradox is that in the context of social media, people would prefer that it not exist at all, thereby preserving their privacy, but would prefer to be able to access it and give up privacy if others are using it.
 
 electronic-health-records:
-CaseStudy: privacy/privacyTradeoffs/electronic-health-records
+Heading: Sidebar: Electronic Health Records
+An EHR is the electronic version of a patient’s record, including medical history, biographical information, and testing and imaging data. The purported benefits of EHR adoption include [improvements in the delivery of care](https://pmc.ncbi.nlm.nih.gov/articles/PMC9647912/), [access to data for research](https://pmc.ncbi.nlm.nih.gov/articles/PMC10946197/), [reduced medical errors](https://pubmed.ncbi.nlm.nih.gov/26136462/), and [expanded care modalities](https://pubmed.ncbi.nlm.nih.gov/19275987/) such as telehealth and e-messaging. Nevertheless, it is important to note the [mixed results of EHR adoption](https://www.ama-assn.org/practice-management/digital-health/electronic-health-record-ehr-use-research) depending on the specific ways it is implemented.
+
+On the other hand, the [risk of privacy violations is heightened](https://pmc.ncbi.nlm.nih.gov/articles/PMC7349636/) with the adoption of EHRs, which has been further exacerbated by recent growth in EHR access by mobile devices, third-party sharing (including between organizations, clinicians, and federal agencies), and hacking incidents. At the same time, unauthorized access occurs most often through an abuse of privileges or unauthenticated access/disclosures of information. In the context of research, EHR data integration similarly carries security as well as reidentification risks.
+
+According to [HIPAA reports](https://www.hhs.gov/hipaa/for-professionals/breach-notification/reports-congress/index.html), from 2010 to 2019, 255.18 million people were affected by 3,051 healthcare data breach incidents caused by hacking, unauthorized access, theft, and improper disposal. Because EHRs are stored digitally, [cyberattacks involving Ransomware have increased](https://ieeexplore.ieee.org/abstract/document/8726303), with individual incidents exposing medical records and social security numbers of up to a million patients.
 
 contact-tracing-during-pandemics:
 CaseStudy: privacy/privacyTradeoffs/contact-tracing-during-pandemics
 
 early-alerts-for-epidemics:
-CaseStudy: privacy/privacyTradeoffs/early-alerts-for-epidemics
+Heading: Sidebar: Early Alerts for Epidemics
+Search history and other online data have been used to [provide early alerts for epidemics](https://www.heinz.cmu.edu/~acquisti/papers/AcquistiTaylorWagman-JEL-2016.pdf). Projects such as [Google Flu Trends](https://datacollaboratives.org/cases/google-flu-trends.html), [HealthMap](https://www.healthmap.org/en/), and the [Program for Monitoring Emerging Diseases](https://www.promedmail.org) use search history coupled with news reports to produce early warnings about seasonal influenza and emerging outbreaks. These initiatives show how repurposed personal data can support public health goals, but it can also easily be used for a variety of unanticipated inferences, such as [social mapping](https://www.nytimes.com/2006/08/09/technology/a-face-is-exposed-for-aol-searcher-no-4417749.html), [political and religious affiliation identification](https://www.pnas.org/doi/10.1073/pnas.1218772110), or [creditworthiness](https://www.wsj.com/articles/SB10001424052748703294904575385532109190198?gaa_at=eafs&gaa_n=AWEtsqdoHMLyc-wkuHO141C-tWQ7S6TRK0uSe1ls3evXBRPaIJXY0y1mzOZVt6Djb1I%3D&gaa_ts=699e5f2f&gaa_sig=dWchPyT4YTeMDyMDz1w4H5Q8zNeuL84QRSCTcb7mncZLQ0zVuSwcJxw022RpHKW5Mgn1iu1yikMUmEgb70pU4Q%3D%3D).
 
 emergency-mapping-of-mental-health:
-CaseStudy: privacy/privacyTradeoffs/emergency-mapping-of-mental-health
+Heading: Sidebar: Emergency Mapping of Mental Health
+Another opportunity in public health is [emergency mapping of mental health](https://arxiv.org/pdf/1612.00323) using behavioral data collected via smartphones and social media. Currently, the traditional model of care relies on periodic self-reports of symptoms, which suffer from subjectivity, memory biases, and the patient's current mood. Furthermore, individuals with mental conditions usually seek care once a crisis has already happened. Access to novel behavioral data, such as search history and social media posts, may be used to monitor mental health-related symptoms outside a clinical setting without relying on self-reported data. Several studies have shown that digital behavioral data can be utilized to recognize bipolar disorders, mood, and stress. Additionally, researchers at Harvard University used Twitter data, noting affect, linguistic style, and context, to reliably [detect the onset of depression](https://arxiv.org/pdf/1608.07740) several months before diagnosis. While these uses of behavioral data may one day enable more proactive support and treatment, they also enable inferences about highly sensitive details that individuals may never want disclosed.
 
 medical-research:
-CaseStudy: privacy/privacyTradeoffs/medical-research
+Heading: Sidebar: Medical Research
+Medical research increasingly depends on access to large-scale health and genomic databases. One prominent example is [The Cancer Genome Atlas](https://www.cancer.gov/ccg/research/genome-sequencing/tcga) (TCGA), which aggregates genetic and molecular data from thousands of cancer patients. By enabling researchers to analyze vast genomic datasets, TCGA has helped identify the genetic drivers of many cancers and opened new avenues for targeted therapies.
+
+Population-scale biobanks further extend these capabilities alongside increases in the risk of privacy violations. Initiatives in the US ([NIH All of Us Research Program](https://allofus.nih.gov)) and the UK ([UK Biobank](https://www.ukbiobank.ac.uk)) aim to enroll large swaths of the population, collecting EHRs, genomic data, and survey information to support research on the causes of disease. The resource has generated thousands of publications identifying genetic and environmental risk factors for conditions such as heart disease, cancer, and diabetes. Participants in the US also benefit from direct reports on genetic results about ancestry, traits, and certain health-related DNA findings. Nevertheless, similarly to genomic databases, both programs carry risks of reidentification, potentially exposing participants’ sensitive health information. For more information on privacy risks related to open research data, see “[Open research data poses real world risks that need to be managed](https://blogs.lse.ac.uk/impactofsocialsciences/2024/11/19/open-research-data-poses-real-world-risks-that-need-to-be-managed/).”
+
+The gains from medical research are offset by the risk of the health and genomic data that is collected for medical research being misused, accessed without authorization, and contributing to reidentification. Given that genetic and health data are often uniquely identifying, even datasets that are anonymized or shared for research purposes may expose participants to privacy risks when accessed improperly or combined with other information. Examples of this include:
+
+- The [University of Hawai'i Cancer Center ransomware data breach](https://therecord.media/university-of-hawaii-ransomware-data-breach) exposed the records of 1.2 million people, including specific health and trial data related to over 80,000 participants.
+- Researchers have demonstrated that supposedly [anonymized genomic data can sometimes be reidentified](https://www.nature.com/articles/nrg3723) by combining genomic data with publicly available genealogy databases and demographic information.
+- [Google partnered with Ascension hospitals](https://www.wsj.com/articles/google-s-secret-project-nightingale-gathers-personal-health-data-on-millions-of-americans-11573496790?gaa_at=eafs&gaa_n=AWEtsqeV0dI5W4TmBCW49ahogjWYjf0mBcaQyHT9hJP5xu2mscnDYmPgTzeAAqTqpGY%3D&gaa_ts=69b34a15&gaa_sig=qL25kcoQoMhY8LPO10_qBHZPyXhwUWF6JsgVZnkTnoe-jJZbS98WhxUlpZfrpjbN4mFOcQK1M3K4skj4Y_a_EA%3D%3D) to collect and analyze millions of detailed patient medical records without notifying the patients or their doctors whose data was included.
+- [A fringe group of international scientists](https://www.nytimes.com/2026/01/24/us/children-genetics-race-science.html) thwarted the National Institutes of Health safeguards, accessing the data of thousands of children to argue for the intellectual superiority of white people.
 
 urban-planning-research:
-CaseStudy: privacy/privacyTradeoffs/urban-planning-research
+Heading: Sidebar: Urban Planning Research
+Research in urban planning draws on behavioral data to improve planning and evaluation of city design. For example, [Lauren Alexander](https://pmc.ncbi.nlm.nih.gov/articles/PMC5774986/), a professor of Civil Engineering at MIT, used smartphone location data from millions of people to estimate the origins and destinations of each trip, inferring the purpose, which supports more accurate models of congestion and infrastructure needs. Additionally, [Jeong et al.](https://pubmed.ncbi.nlm.nih.gov/39755829/) used smartphone accelerometer data from the NIH All of Us research program to study “activity inequality” across cities and countries. They found that walkable environments are associated with greater activity across all groups, with the greatest increases among women.
+
+However, the types of data that urban planning largely relies on—location, mobility, and transportation data—are susceptible to data misuse and unauthorized access, violating the privacy of the individuals from whom it was generated. Examples of this include:
+
+- [Uber and Lyft unintentionally sending gig workers’ Social Security numbers to social media companies](https://news.northeastern.edu/2024/11/15/uber-privacy-social-security-leak/),
+- [Strava giving away locations of secret US army bases](https://www.theguardian.com/world/2018/jan/28/fitness-tracking-app-gives-away-location-of-secret-us-army-bases), and
+- [The New York Times analyzing a large location dataset and showing that many of the twelve million phones could be easily reidentified](https://www.nytimes.com/interactive/2019/12/19/opinion/location-tracking-cell-phone.html).
 
 economics-research:
-CaseStudy: privacy/privacyTradeoffs/economics-research
+Heading: Sidebar: Economics Research
+In economics, access to real-time anonymized data from private companies has provided researchers and policymakers with more visibility into the health of the economy. For example, the [Opportunity Insights Economic Tracker](https://opportunityinsights.org/tracker-resources) was first created to monitor the economic impact of COVID-19 by aggregating anonymized data on credit card spending, payroll, and job postings. Even now, the tracker continues to aid studies of how different policy responses affect employment and spending across income groups. Furthermore, Edward Knotek, director of research at the Federal Reserve Bank of Cleveland, [found](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwiw9-PXpZ2TAxU1D1kFHQK8FvoQFnoECCEQAQ&url=https%3A%2F%2Fwww.clevelandfed.org%2F-%2Fmedia%2Fproject%2Fclevelandfedtenant%2Fclevelandfedsite%2Fpublications%2Fworking-papers%2F2024%2Fwp2406.pdf&usg=AOvVaw17wyQyr77wISMq15YivCIw&opi=89978449) that greater access to payment data can improve models and predictions about consumption and inflation more accurately than traditional surveys of forecasters.
+
+However, the types of financial and behavioral data used to support this research also create privacy risks when collected, shared, or breached. Examples of this include the [Capital Economics Research leak](https://www.twingate.com/blog/tips/capital-economics-data-breach), which exposed the personal and financial information of 264,000 individuals, and the [Equifax data breach](https://www.ftc.gov/enforcement/refunds/equifax-data-breach-settlement), which exposed sensitive financial information, including Social Security numbers and credit histories of over 140 million Americans.
 
 safeguards:
 Heading: Note: Safeguards for Research Data
@@ -220,7 +253,7 @@ For more reading, see the following articles:
 - See “[Balancing Access to Health Data and Privacy: A Review of the Issues and Approaches for the Future](https://pmc.ncbi.nlm.nih.gov/articles/PMC2965886/),” for information on Data Enclaves, which are secure environments where sensitive data can be accessed under supervision without being removed or widely shared.
 
 economic-efficiency:
-Heading: Note: Economic Efficiency
+Heading: Sidebar: Economic Efficiency
 The idea of economic efficiency centers around people getting as much good (surplus) as possible from markets.
 
 In an efficient market, there will be a range of consumers, each willing to buy the given product at some price. The greatest number of consumers will be willing to buy the product at a very low price, and the fewest (zero) consumers will be willing to buy the product at a sufficiently high price. From this, economists are able to derive the downward-sloping demand curve. Similarly, there will be producers willing to produce some quantity of the product at each given price. The higher the price, the more they are willing to produce. From this, economists derive the upward-sloping supply curve. The market settles (reaches equilibrium) where these curves meet.
@@ -228,19 +261,35 @@ In an efficient market, there will be a range of consumers, each willing to buy 
 At this equilibrium quantity, there is some number of consumers to the left of it who would have been willing to pay a higher price. We call the sum of the difference between the higher price they were willing to pay and the lower equilibrium price “consumer surplus.” Correspondingly, there are producers to the left of the equilibrium quantity who would have been willing to produce some amount of the product for less than the equilibrium price they receive. We call the sum of the difference between the higher price they received and the lower price they were willing to pay “producer surplus.” Taken together, consumer and producer surplus are referred to as “total surplus.” The market equilibrium point is where total surplus is maximized.
 
 government-distribution-of-aid:
-CaseStudy: privacy/privacyTradeoffs/government-distribution-of-aid
+Heading: Sidebar: Government Distribution of Aid
+In some cases, more detailed information about firms or individuals can allow governments to distribute resources more efficiently. When policymakers lack granular economic data, assistance programs may be distributed based on incomplete information rather than actual need. Nevertheless, collecting this information would also require firms to disclose more detailed financial data to the government.
+
+One example of this trade-off is the government distribution of aid during the COVID-19 pandemic. The [US Paycheck Protection Program](https://www.sba.gov/funding-programs/loans/covid-19-relief-options/paycheck-protection-program) provided large, forgivable loans to small businesses, with limited to no information available to the Treasury about each firm’s financial health. As a result, loans were intermediated through local banks and disproportionately flowed to firms with which the banks had strong connections rather than those in greatest need. Economists cited by the [New York Times](https://www.nytimes.com/2021/02/19/business/privacy-open-data-public.html) estimate that “the program spent between $150,000 and $377,000 per job saved, a high price for a program that was guaranteed for only a few months.” More timely and granular data on the financial health of firms would likely have aided the government in allocating loans more efficiently to those in the greatest need. An example of such a solution is the previously mentioned [Opportunity Insights Economic Tracker](https://opportunityinsights.org/tracker-resources/), which could improve the allocation of goods.
+
+Notably, data-driven government distribution of aid would not create a more “economically-efficient” system in a formal sense, as it does not increase surplus in the market. It simply improves the “efficiency” of government fund use in the colloquial sense.
 
 automated-and-expanded-credit-scoring:
-CaseStudy: privacy/privacyTradeoffs/automated-and-expanded-credit-scoring
+Heading: Sidebar: Automated and Expanded Credit Scoring
+Access to broader and more novel forms of data on individuals can also improve economic efficiency by enabling lenders to make more accurate assessments of credit risk, thereby allowing them to expand credit access. These companies [bridge the gap](https://www.afi-global.org/wp-content/uploads/2025/02/Alternative-Data-for-Credit-Scoring.pdf) created by traditional credit scoring that relies heavily on past financial histories, which excludes individuals who lack a documented credit record, such as recent graduates, new immigrants, or those who are unbanked. In these cases, however, gains in credit access are balanced against the requirement that individuals share more personal behavioral and financial information.
+
+Private firms also use data to build decision-making algorithms, including credit scoring models that could expand credit access. [Chan et al.](https://pubsonline.informs.org/doi/10.1287/mksc.2021.1335) found substantial benefits for both borrowers and lenders from expanded credit access enabled by auto loan inquiries submitted digitally to Equifax, one of the three major consumer credit bureaus in the United States. They found that better-verified data increased the average loan origination rate by 35.5%, without substantially raising the interest rates charged on loans. On the other hand, lenders also benefited from an estimated 19.6% increase in profit from expanded credit access.[^10] Therefore, expanded access to data related to credit benefited borrowers, with a limited increase in cost, while simultaneously increasing lender profits.
 
 targeted-advertising-and-price-discrimination:
-CaseStudy: privacy/privacyTradeoffs/targeted-advertising-and-price-discrimination
+Heading: Sidebar: Targeted Advertising and Price Discrimination
+Firms can also utilize access to detailed behavioral data to predict consumer preferences and deliver advertisements that are more likely to generate purchases, thereby matching products with potential buyers. However, in order to achieve this level of targeting, firms collect and analyze extensive information about individuals’ browsing activity, location, purchases, and social networks.
+
+Targeted advertising typically uses data such as search history, location, purchases, social networks, and demographics, collected from users, to decide which ads to show to which individuals and when. Access to such data allows advertisers to [significantly improve click-through rates](https://pubsonline.informs.org/doi/10.1287/mnsc.1100.1246) and show users products they may desire.
+
+This form of data-driven advertising can also enable price discrimination, where firms offer different prices or promotions to different consumers based on their willingness to pay. On one hand, this enables museums or theme parks to offer student discounts and charge lower prices to groups with lower purchasing power. On the other hand, companies may use detailed consumer data to identify customers who are less price sensitive and charge them higher prices. For example, [Instacart has been criticized](https://www.pbs.org/newshour/nation/instacart-ends-program-where-users-see-different-prices-for-the-same-item-at-same-store) for using personalized pricing and promotions based on consumers’ purchase histories and shopping behavior. This means that some customers saw higher prices or fewer deals than others for the same products. While in the case of theme parks and museums, the use of price discrimination expands access and output for more people, the use of price discrimination by Instacart simply extracted more money from consumers for the same transaction.
 
 improvements-in-customer-retention:
-CaseStudy: privacy/privacyTradeoffs/improvements-in-customer-retention
+Heading: Sidebar: Improvements in Customer Retention
+Another example of this trade-off is companies' improvement of [customer retention strategies](https://www.sciencedirect.com/science/article/pii/S0377221711008599). In subscription services, consumer activity data can reveal which customers are at risk of ending their subscriptions. These data can even reveal the likely impacts of different interventions aimed at retaining the customer. Therefore, with greater access to consumers' granular activity data, firms are better able to retain customers. However, these strategies depend on continuous monitoring and analysis of consumers’ activity patterns, which often include detailed records of how individuals use digital services.
 
 the-data-broker-industry:
-CaseStudy: privacy/privacyTradeoffs/the-data-broker-industry
+Heading: Sidebar: The Data Broker Industry
+Data brokers are companies that aggregate data (publicly available and available for purchase) and then license it to other organizations. On one hand, this data can be used to promote fairer hiring practices, improve credit access, and personalize ads. On the other hand, these lists may also [segment individuals](https://www.cbsnews.com/news/the-data-brokers-selling-your-personal-information/) by health statuses, financial distress, and addiction. The granularity of such data can then be used to target vulnerable groups with predatory offers like casinos and [sports betting sites](https://prospect.org/2022/04/04/rollups-big-data-machine-driving-online-sports-betting/), offering gambling addicts a [free first bet](https://www.gamblingcommission.gov.uk/about-us/guide/consumer-experiences-and-attitudes-to-free-bets-and-bonuses).
 
 distributional-tradeoffs:
-CaseStudy: privacy/privacyTradeoffs/distributional-tradeoffs
+Heading: Sidebar: Distributional Trade-Offs
+In the context of national security, former NSA General Counsel Stewart Baker has proposed that this trade-off serves as the foundation for any law enforcement reform. Baker proposes increasing oversight of government officials by reducing their privacy within their law enforcement functions.[^9] He suggests tracking every database search and monitoring how collected data is used in order to deter abuse by analysts. In other words, privacy losses are imposed on institutional actors to safeguard the privacy of the individuals being surveilled. However, such approaches introduce new concerns about internal monitoring, data retention, who has access to such records, and for what purposes. Any similar approach likely creates new vulnerabilities that must themselves be governed and constrained.
