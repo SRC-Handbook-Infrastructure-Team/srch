@@ -139,6 +139,15 @@ universal-design:
 Heading: Note: Universal Design
 For more information, please reference the “[Design Processes](/accessibility/designProcesses)” primer.
 
+universal-design-on-the-iphone-home-screen:
+CaseStudy: accessibility/whatIsAccessibility/universal-design-on-the-iphone-home-screen
+
+designing-assistive-technology-at-hackathons:
+CaseStudy: accessibility/whatIsAccessibility/designing-assistive-technology-at-hackathons
+
+transcripts-and-high-contrast-displays:
+CaseStudy: accessibility/whatIsAccessibility/transcripts-and-high-contrast-displays
+
 epic-systems:
 CaseStudy: accessibility/whatIsAccessibility/epic-systems
 

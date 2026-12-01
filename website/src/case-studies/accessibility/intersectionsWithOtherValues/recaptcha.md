@@ -1,6 +1,7 @@
 ---
-title: "Case Study: Improved CAPTCHA Techniques"
+title: "Improved CAPTCHA Techniques"
 tags: ["accessibility", "intersectionsWithOtherValues"]
+libraryTitle: "CAPTCHA Accessibility (Google reCAPTCHA)"
 ---
 
 Due to a number of problems with existing CAPTCHAs, including inaccessibility and poor efficacy, Google has been working to develop [improved forms of CAPTCHAs](https://developers.google.com/recaptcha/docs/versions) that record and analyze the behavior of website users to determine if they are human. Some of these upgrades to the system have been improvements to accessibility, allowing users with visual and/or hearing impairments to easily complete CAPTCHA tasks.

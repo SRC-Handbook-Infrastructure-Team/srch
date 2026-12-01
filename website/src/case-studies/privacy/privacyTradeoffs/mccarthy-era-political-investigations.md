@@ -1,5 +1,5 @@
 ---
-title: "Case Study: McCarthy-Era Political Investigations"
+title: "McCarthy-Era Political Investigations"
 tags: ["privacy", "privacyTradeoffs"]
 ---
 

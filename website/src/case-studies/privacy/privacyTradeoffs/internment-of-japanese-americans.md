@@ -1,5 +1,5 @@
 ---
-title: "Case Study: Internment of Japanese Americans"
+title: "Internment of Japanese Americans"
 tags: ["privacy", "privacyTradeoffs"]
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "Case Study: Post-9/11 Surveillance of Muslim Americans"
+title: "Post-9/11 Surveillance of Muslim Americans"
 tags: ["privacy", "privacyTradeoffs"]
 ---
 

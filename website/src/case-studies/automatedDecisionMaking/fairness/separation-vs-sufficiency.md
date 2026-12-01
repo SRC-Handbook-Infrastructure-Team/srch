@@ -1,6 +1,7 @@
 ---
-title: "Case Study: Separation vs. Sufficiency"
+title: "Separation vs. Sufficiency"
 tags: ["automatedDecisionMaking", "fairness"]
+libraryTitle: "Separation vs. Sufficiency (Insurance Pricing)"
 ---
 
 #### Domain:

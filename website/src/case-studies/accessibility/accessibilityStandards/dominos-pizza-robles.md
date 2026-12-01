@@ -1,5 +1,5 @@
 ---
-title: "Case Study: Guillermo Robles v. Domino's Pizza LLC"
+title: "Guillermo Robles v. Domino's Pizza LLC"
 tags: ["accessibility", "accessibilityStandards"]
 ---
 

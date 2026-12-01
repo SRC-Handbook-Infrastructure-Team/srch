@@ -1,6 +1,7 @@
 ---
-title: "Case Study: Universal Design"
+title: "Universal Design"
 tags: ["accessibility", "designProcesses"]
+libraryTitle: "Universal Design (Headspace)"
 ---
 
 [Headspace](https://organizations.headspace.com/blog/leading-in-disability-inclusion-headspace-recognized-as-a-2024-best-place-to-work-by-dei), a meditation and mental health app, was designed with universal accessibility in mind from the start. The design team prioritized creating an experience that would work for users with varying digital literacy, cognitive abilities, and stress levels—recognizing that their target audience (people seeking mental health support) includes many who experience cognitive overload.

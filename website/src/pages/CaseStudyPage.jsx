@@ -1,15 +1,14 @@
 import "../styles/CaseStudies.css";
 
 import { useEffect, useMemo, useState } from "react";
-import { Link, useParams } from "react-router-dom";
-import { Collapsible, Icon } from "@chakra-ui/react";
-import { LuChevronRight } from "react-icons/lu";
-import ReactMarkdown from "react-markdown";
-import remarkGfm from "remark-gfm";
-
-import GridBackground from "../components/GridBackground";
-import MarkdownRenderer from "../util/MarkdownRenderer";
+import { Link, useNavigate, useParams } from "react-router-dom";
+import { LuChevronLeft, LuChevronRight } from "react-icons/lu";
+import CaseStudyCard from "../components/CaseStudyCard";
+import { useCaseStudies } from "../util/useCaseStudies";
+import MarkdownRenderer, { getContent } from "../util/MarkdownRenderer";
+import { drawerAliases } from "../util/drawerAliases";
 import { parseCaseStudy } from "../util/caseStudyContent";
+import { SectionIcon } from "../util/sectionIcons";
 
 const caseStudyFiles = import.meta.glob("../case-studies/**/*.md", {
   query: "?raw",
@@ -38,10 +37,10 @@ function findCaseStudyLoader(sectionId, subsectionId, slug) {
   return entry?.[1] || null;
 }
 
-function renumberCaseStudyLocally(content = "", definitions = {}) {
+function renumberCaseStudyLocally(title, content, definitions) {
   const order = [];
   const seen = new Set();
-  for (const match of String(content).matchAll(/\[\^([^\]]+)\]/g)) {
+  for (const match of `${title}\n${content}`.matchAll(/\[\^([^\]]+)\]/g)) {
     const key = match[1];
     if (seen.has(key)) continue;
     seen.add(key);
@@ -65,46 +64,59 @@ function renumberCaseStudyLocally(content = "", definitions = {}) {
     );
 
   const nextDefinitions = {};
-  const sources = [];
   for (const key of order) {
     const nextKey = remap[key];
     const definition = String(definitions[key] || "").trim();
     nextDefinitions[nextKey] = definition;
-    sources.push({ key: nextKey, content: definition });
   }
 
   return {
+    title: rewrite(title),
     content: rewrite(content),
     definitions: nextDefinitions,
-    sources,
   };
+}
+
+function RelatedCaseStudies({ sectionId, subsectionId, slug }) {
+  const caseStudies = useCaseStudies();
+  const related = caseStudies
+    .filter((candidate) => candidate.href !== `/case-studies/${sectionId}/${subsectionId}/${slug}`)
+    .map((candidate) => ({
+      candidate,
+      samePrimer: candidate.sectionId === sectionId && candidate.subsectionId === subsectionId,
+      sameModule: candidate.sectionId === sectionId,
+    }))
+    .sort((a, b) =>
+      Number(b.samePrimer) - Number(a.samePrimer) ||
+      Number(b.sameModule) - Number(a.sameModule),
+    )
+    .slice(0, 4);
+
+  if (!related.length) return null;
+
+  return (
+    <section className="related-case-studies" aria-labelledby="related-case-studies-heading">
+      <h2 id="related-case-studies-heading">Related Case Studies</h2>
+      <div className="related-case-studies-grid">
+        {related.map(({ candidate }) => (
+          <CaseStudyCard key={candidate.id} study={candidate} heading="h3" />
+        ))}
+      </div>
+    </section>
+  );
 }
 
 function CaseStudyPage() {
   const { sectionId, subsectionId, slug } = useParams();
+  const id = `${sectionId}/${subsectionId}/${slug}`;
+  return <CaseStudyDetail key={id} {...{ sectionId, subsectionId, slug, id }} />;
+}
+
+function CaseStudyDetail({ sectionId, subsectionId, slug, id }) {
+  const navigate = useNavigate();
   const [study, setStudy] = useState(null);
   const [error, setError] = useState("");
-  const [theme, setTheme] = useState("light");
-  const [showSources, setShowSources] = useState(false);
-
-  useEffect(() => {
-    const root = document.documentElement;
-    if (!root) return;
-
-    const getCurrentTheme = () => root.getAttribute("data-theme") || "light";
-    setTheme(getCurrentTheme());
-
-    const observer = new MutationObserver(() => {
-      setTheme(getCurrentTheme());
-    });
-
-    observer.observe(root, {
-      attributes: true,
-      attributeFilter: ["data-theme"],
-    });
-
-    return () => observer.disconnect();
-  }, []);
+  const [primer, setPrimer] = useState(null);
 
   useEffect(() => {
     let cancelled = false;
@@ -116,12 +128,10 @@ function CaseStudyPage() {
           throw new Error("Case study not found");
         }
         const raw = await loader();
-        const id = `${sectionId}/${subsectionId}/${slug}`;
         const parsed = parseCaseStudy(raw, id);
         if (!cancelled) {
           setStudy(parsed);
           setError("");
-          document.title = `${parsed.title} | SRCH`;
         }
       } catch (err) {
         if (!cancelled) {
@@ -131,24 +141,42 @@ function CaseStudyPage() {
       }
     }
 
+    window.scrollTo(0, 0);
     load();
+    getContent(sectionId, subsectionId)
+      .then((primer) => {
+        if (!cancelled) setPrimer(primer);
+      })
+      .catch((error) => console.error("Unable to load primer links:", error));
     return () => {
       cancelled = true;
     };
-  }, [sectionId, subsectionId, slug]);
+  }, [sectionId, subsectionId, slug, id]);
+
+  useEffect(() => {
+    if (!study && !error) return;
+    const previousTitle = document.title;
+    document.title = `${study ? (study.libraryTitle || study.title).replace(/\[\^[^\]]+\]/g, "") : "Case study unavailable"} | SRCH`;
+    return () => {
+      document.title = previousTitle;
+    };
+  }, [study, error]);
 
   const moduleLabel = MODULE_LABELS[sectionId] || prettify(sectionId || "");
 
-  const primerHref = `/${sectionId}/${subsectionId}/${slug}`;
+  const primerPath = `/${sectionId}/${subsectionId}`;
+  const primerMetadata = primer?.frontmatter;
+  const primerTitle = primerMetadata?.title || prettify(subsectionId);
+  const primerLabel = [primerMetadata?.identifier, primerTitle].filter(Boolean).join(" – ");
+  const drawerKey = drawerAliases[id] || slug;
+  const primerHref = primer?.sidebar?.[drawerKey] ? `${primerPath}/${drawerKey}` : null;
 
   const localized = useMemo(() => {
     if (!study) {
-      return { content: "", definitions: {}, sources: [] };
+      return { title: "", content: "", definitions: {} };
     }
-    return renumberCaseStudyLocally(study.content, study.definitions);
+    return renumberCaseStudyLocally(study.libraryTitle || study.title, study.content, study.definitions);
   }, [study]);
-
-  const sources = localized.sources;
 
   const markdownContent = useMemo(() => {
     if (!localized.content) return "";
@@ -158,114 +186,68 @@ function CaseStudyPage() {
     return defs ? `${localized.content}\n\n${defs}` : localized.content;
   }, [localized]);
 
-  if (error) {
-    return (
-      <main className="case-study-detail-page">
-        <section className="case-study-detail-content">
-          <p>{error}</p>
-          <Link to="/case-studies" className="case-study-primer-link">
-            Back to case study library
-          </Link>
-        </section>
-      </main>
-    );
-  }
-
-  if (!study) {
-    return (
-      <main className="case-study-detail-page case-study-detail-page--loading">
-        <section className="case-study-detail-content">
-          <p>Loading case study…</p>
-        </section>
-      </main>
-    );
-  }
+  const titleParts = localized.title.split(/\[\^(\d+)\]/g);
 
   return (
-    <>
-      <div className="shared-grid case-study-detail-grid">
-        <GridBackground
-          height="600px"
-          theme={theme}
-          title={study.title}
-        />
-      </div>
-
-      <main className="case-study-detail-page">
-        <section className="case-study-detail-content">
-          <header className="case-study-detail-header">
-            {moduleLabel ? (
-              <span className="case-study-module-tag">{moduleLabel}</span>
-            ) : (
-              <span />
-            )}
-            <div className="case-study-detail-links">
-              <Link to={primerHref} className="case-study-primer-link">
-                View in primer context
-              </Link>
-              <Link to="/case-studies" className="case-study-primer-link">
-                Back to case study library
-              </Link>
-            </div>
-          </header>
-
-          {sources.length > 0 ? (
-            <section
-              className="footnotes case-study-sources-section"
-              aria-label="Sources"
-            >
-              <button
-                type="button"
-                className="footnotes-toggle"
-                onClick={() => setShowSources((prev) => !prev)}
-                aria-expanded={showSources}
-                aria-controls="case-study-sources-list"
-              >
-                <span
-                  className={`footnotes-caret${showSources ? " open" : ""}`}
-                >
-                  <Icon as={LuChevronRight} boxSize="0.9em" />
+    <main className="case-study-detail-page">
+      <Link to="/case-studies" className="case-study-library-link">
+        <LuChevronLeft aria-hidden="true" />
+        Case Study Library
+      </Link>
+      <article className="case-study-detail-content" aria-busy={!study && !error}>
+        {study ? (
+          <>
+            <header className="case-study-detail-header">
+              <h1>
+                {titleParts.map((part, index) => {
+                  if (index % 2 === 0) return part;
+                  const firstTitleReference = titleParts.findIndex((value, position) => position % 2 === 1 && value === part) === index;
+                  const hasBodyReference = localized.content.includes(`[^${part}]`);
+                  return (
+                    <sup key={index}>
+                      <a
+                        id={firstTitleReference && !hasBodyReference ? `user-content-fnref-${part}` : undefined}
+                        href={`#user-content-fn-${part}`}
+                        aria-label={`Source ${part}`}
+                      >
+                        {part}
+                      </a>
+                    </sup>
+                  );
+                })}
+              </h1>
+              <div className="case-study-detail-links">
+                <span className="case-study-module-tag">
+                  <SectionIcon sectionId={sectionId} size="1em" />
+                  {moduleLabel}
                 </span>
-                Sources
-              </button>
-              <Collapsible.Root open={showSources}>
-                <Collapsible.Content>
-                  <ol
-                    id="case-study-sources-list"
-                    className="case-study-sources-list"
-                  >
-                    {sources.map((source) => (
-                      <li key={source.key}>
-                        <span className="case-study-source-num">
-                          {source.key}
-                        </span>
-                        <span className="case-study-source-body">
-                          <ReactMarkdown remarkPlugins={[remarkGfm]}>
-                            {source.content}
-                          </ReactMarkdown>
-                        </span>
-                      </li>
-                    ))}
-                  </ol>
-                </Collapsible.Content>
-              </Collapsible.Root>
-            </section>
-          ) : null}
+                {primerHref && (
+                  <Link to={primerHref} className="case-study-primer-link">
+                    <span>Module: {primerLabel}</span>
+                    <LuChevronRight aria-hidden="true" />
+                  </Link>
+                )}
+              </div>
+            </header>
 
-          <section className="case-study-detail-section" aria-label="Case study">
-            <MarkdownRenderer
-              content={markdownContent}
-              sidebar={{}}
-              sectionId={sectionId}
-              subsectionId={subsectionId}
-              onDrawerOpen={() => {}}
-              onNavigation={() => {}}
-              includeReferences={false}
-            />
-          </section>
-        </section>
-      </main>
-    </>
+            <section className="case-study-detail-section" aria-label="Case study">
+              <MarkdownRenderer
+                content={markdownContent}
+                sidebar={primer?.sidebar}
+                sectionId={sectionId}
+                subsectionId={subsectionId}
+                onDrawerOpen={(term, hash = "") => navigate(`${primerPath}/${term}${hash}`)}
+                onNavigation={(target) => navigate(`/${target.replace(/^\//, "")}`)}
+                inlineSources
+              />
+            </section>
+            <RelatedCaseStudies sectionId={sectionId} subsectionId={subsectionId} slug={slug} />
+          </>
+        ) : (
+          <p role="status">{error || "Loading case study…"}</p>
+        )}
+      </article>
+    </main>
   );
 }
 

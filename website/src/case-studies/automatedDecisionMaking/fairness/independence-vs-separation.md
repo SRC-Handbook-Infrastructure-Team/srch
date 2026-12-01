@@ -1,6 +1,7 @@
 ---
-title: "Case Study: Independence vs. Separation"
+title: "Independence vs. Separation"
 tags: ["automatedDecisionMaking", "fairness"]
+libraryTitle: "Independence vs. Separation (Loan Approvals)"
 ---
 
 #### Domain:

@@ -1,5 +1,5 @@
 ---
-title: "Case Study: Racial Bias in Healthcare Risk Assessment"
+title: "Racial Bias in Healthcare Risk Assessment"
 tags: ["automatedDecisionMaking", "bias"]
 ---
 

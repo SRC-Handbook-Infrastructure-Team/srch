@@ -1,6 +1,6 @@
 ---
 type: sidebar
-title: "Disability Case Study: Hackathons"
+title: "Designing Assistive Technology at Hackathons"
 tags: ["accessibility", "whatIsAccessibility"]
 ---
 

@@ -1,6 +1,6 @@
 ---
 type: note
-title: "Universal Design Case Study: iPhone Home Screens"
+title: "Universal Design on the iPhone Home Screen"
 tags: ["accessibility", "whatIsAccessibility"]
 ---
 

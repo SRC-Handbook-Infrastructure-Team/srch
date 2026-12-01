@@ -5,7 +5,7 @@
 
 import "../styles/MarkdownPage.css";
 import { useState, useEffect, useCallback, useRef, useMemo } from "react";
-import { useParams, useNavigate, useLocation } from "react-router-dom";
+import { Link, useParams, useNavigate, useLocation } from "react-router-dom";
 import { Box } from "@chakra-ui/react";
 import ReactMarkdown from "react-markdown";
 import rehypeRaw from "rehype-raw";
@@ -24,6 +24,7 @@ import MarkdownRenderer, {
 import { SectionIcon } from "../util/sectionIcons";
 import primersData from "../primers_to_curriculum.json";
 import { drawerAliases } from "../util/drawerAliases.js";
+import { caseStudyHrefForDrawer } from "../util/useCaseStudies";
 
 function getInitialTheme() {
   if (typeof document === "undefined") return "light";
@@ -636,12 +637,11 @@ function MarkdownPage() {
       .trim();
     const typeMatch = /^(Note|Sidebar|Case Study|Case Studies):/i.exec(headingText);
     const drawerType = typeMatch?.[1].toLowerCase() === "case studies" ? "case study" : typeMatch?.[1].toLowerCase() || "note";
-    const displayHeading = drawerType === "case study"
-      ? heading.replace(/^Case (Study|Studies):\s*/i, (_, word) => `Case ${word.toLowerCase() === "studies" ? "Studies" : "Study"}: `)
-      : typeMatch
-      ? heading.replace(/^(Note|Sidebar|Case Study):\s*/i, "")
-      : heading;
+    const displayHeading = heading.replace(/^(Note|Sidebar|Case Study|Case Studies):\s*/i, "");
     const DrawerIcon = drawerType === "case study" ? LuBriefcase : drawerType === "sidebar" ? LuBookOpen : LuStickyNote;
+    const caseStudyHref = drawerType === "case study"
+      ? caseStudyHrefForDrawer(sectionId, subsectionId, key)
+      : null;
 
     const node = (
       <>
@@ -674,17 +674,12 @@ function MarkdownPage() {
             includeReferences={false}
           />
         </div>
-        {drawerType === "case study" && (
-          <button
-            type="button"
-            className="case-study-library-back-link"
-            onClick={() => {
-              closeRightDrawer();
-              navigate("/case-studies");
-            }}
-          >
-            View all case studies
-          </button>
+        {caseStudyHref && (
+          <div className="case-study-drawer-links">
+            <Link to={caseStudyHref} className="case-study-library-back-link">
+              View case study
+            </Link>
+          </div>
         )}
       </>
     );

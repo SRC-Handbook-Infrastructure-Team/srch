@@ -1,6 +1,7 @@
 ---
-title: "Case Study: Individual vs. Group Fairness"
+title: "Individual vs. Group Fairness"
 tags: ["automatedDecisionMaking", "fairness"]
+libraryTitle: "Individual vs. Group Fairness (Predictive Classification)"
 ---
 
 #### Domain:

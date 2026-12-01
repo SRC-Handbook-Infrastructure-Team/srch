@@ -957,6 +957,7 @@ function MarkdownRenderer({
   allDefinitions = {},
   referenceIdPrefix = "user-content-fnref",
   includeReferences = true,
+  inlineSources = false,
 }) {
   const rendererRef = useRef(null);
   const processed = useMemo(() => {
@@ -1706,7 +1707,7 @@ function MarkdownRenderer({
 
 
   useEffect(() => {
-    if (!includeReferences) return;
+    if (!includeReferences || inlineSources) return;
     function handleFootnoteClick(e) {
       const a = e.target.closest('a[href^="#user-content-fn-"]');
       if (a) {
@@ -1720,7 +1721,7 @@ function MarkdownRenderer({
     }
     document.addEventListener("click", handleFootnoteClick);
     return () => document.removeEventListener("click", handleFootnoteClick);
-  }, [includeReferences]);
+  }, [includeReferences, inlineSources]);
 
   useEffect(() => {
     if (!showFootnotes || !pendingScrollId.current) return;
@@ -1740,39 +1741,43 @@ function MarkdownRenderer({
     if (!includeReferences || !processed.footnotes.length) return null;
     return (
       <section id="bibliography" data-footnotes className="footnotes">
-        <button
-          type="button"
-          className="footnotes-toggle"
-          onClick={() => setShowFootnotes((prev) => !prev)}
-          aria-expanded={showFootnotes}
-          aria-controls="footnotes-list"
-          style={{
-            display: "flex",
-            alignItems: "center",
-            background: "none",
-            border: "none",
-            color: "var(--color-header)",
-            fontFamily: "Be Vietnam Pro, sans-serif",
-            fontWeight: 600,
-            fontSize: "1.5em",
-            cursor: "pointer",
-            marginTop: "1.5rem",
-            marginBottom: "1.5rem",
-          }}
-        >
-          <span
-            className={`footnotes-caret${showFootnotes ? " open" : ""}`}
+        {inlineSources ? (
+          <h2 className="case-study-sources-heading">Sources:</h2>
+        ) : (
+          <button
+            type="button"
+            className="footnotes-toggle"
+            onClick={() => setShowFootnotes((prev) => !prev)}
+            aria-expanded={showFootnotes}
+            aria-controls="footnotes-list"
             style={{
-              marginRight: 8,
-              transform: showFootnotes ? "rotate(90deg)" : "none",
+              display: "flex",
+              alignItems: "center",
+              background: "none",
+              border: "none",
+              color: "var(--color-header)",
+              fontFamily: "Be Vietnam Pro, sans-serif",
+              fontWeight: 600,
+              fontSize: "1.5em",
+              cursor: "pointer",
+              marginTop: "1.5rem",
+              marginBottom: "1.5rem",
             }}
           >
-            <Icon as={LuChevronRight} boxSize="0.9em" />
-          </span>
-          {"References"}
-          {}{" "}
-        </button>
-        <Collapsible.Root open={showFootnotes}>
+            <span
+              className={`footnotes-caret${showFootnotes ? " open" : ""}`}
+              style={{
+                marginRight: 8,
+                transform: showFootnotes ? "rotate(90deg)" : "none",
+              }}
+            >
+              <Icon as={LuChevronRight} boxSize="0.9em" />
+            </span>
+            {"References"}
+            {}{" "}
+          </button>
+        )}
+        <Collapsible.Root open={inlineSources || showFootnotes}>
           <Collapsible.Content>
             <ol
               id="footnotes-list"

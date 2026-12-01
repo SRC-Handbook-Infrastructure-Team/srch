@@ -1,5 +1,5 @@
 ---
-title: "Case Study: FISA Controversy"
+title: "FISA Controversy"
 tags: ["privacy", "privacyTradeoffs"]
 ---
 

@@ -1,6 +1,7 @@
 ---
-title: "Case Study: Accuracy vs. Fairness"
+title: "Accuracy vs. Fairness"
 tags: ["automatedDecisionMaking", "fairness"]
+libraryTitle: "Accuracy vs. Fairness (Criminal Justice Risk Assessment)"
 ---
 
 #### Domain:

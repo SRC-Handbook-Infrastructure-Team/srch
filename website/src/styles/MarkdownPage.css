@@ -1124,11 +1124,17 @@ html body .main-content:focus-visible {
   outline: none !important;
 }
 
+.case-study-drawer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--small-spacing);
+  margin: 1.5rem 1.5rem 0.5rem;
+}
+
 .case-study-library-back-link {
   display: inline-flex;
   align-items: center;
 
-  margin: 1.5rem 1.5rem 0.5rem;
   padding: 0;
 
   border: none;

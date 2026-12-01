@@ -1,6 +1,7 @@
 ---
-title: "Case Study: Hiring Fairly in the Age of Algorithms"
+title: "Hiring Fairly in the Age of Algorithms"
 tags: ["automatedDecisionMaking", "bias"]
+libraryTitle: "Hiring Bias in Amazon’s Résumé Screening Tool"
 ---
 
 [Langenkamp et al. (2020)](https://arxiv.org/abs/2004.07132) found that starting in 2014, Amazon used an ADM system to filter through resumes and find the best candidates. However, since the model was optimized to choose the best candidates, and in past hiring data, the majority of good candidates had been male, the model learned to use maleness as an indicator that someone would be a good candidate. This led to a model making hiring decisions that systematically disadvantaged women.

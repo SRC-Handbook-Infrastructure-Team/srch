@@ -2,7 +2,7 @@ import "./styles/App.css";
 import ScrollManager from "./components/ScrollManager";
 import ScrollProgressBar from "./components/ScrollProgressBar";
 import { lazy, Suspense, useEffect, useState } from "react";
-import { Routes, Route, useLocation, useParams, Navigate } from "react-router-dom";
+import { Routes, Route, useLocation } from "react-router-dom";
 import NavBar from "./components/NavBar";
 import Footer from "./components/Footer";
 import GridBackground from "./components/GridBackground";
@@ -20,14 +20,7 @@ const SearchResultsPage = lazy(() => import("./pages/SearchResultsPage"));
 const SidebarLayout = lazy(() => import("./layouts/SidebarLayout"));
 const About = lazy(() => import("./pages/About"));
 const CaseStudies = lazy(() => import("./pages/CaseStudies"));
-// const CaseStudyPage = lazy(() => import("./pages/CaseStudyPage"));
-
-function CaseStudyPrimerRedirect() {
-  const { sectionId, subsectionId, slug } = useParams();
-  return (
-    <Navigate to={`/${sectionId}/${subsectionId}/${slug}`} replace />
-  );
-}
+const CaseStudyPage = lazy(() => import("./pages/CaseStudyPage"));
 
 function AppRoutes() {
   const location = useLocation();
@@ -74,7 +67,7 @@ function AppRoutes() {
         ? {
           title: "Case Study Library",
           subtitle:
-            "Explore case studies across privacy, accessibility, and automated decision making.",
+            "Explore case studies across privacy, accessibility, and automated decision making. Use these examples to examine who is affected by computing decisions and bring those questions into the classroom.",
           }
       : {
           title: "Meet our team!",
@@ -183,13 +176,9 @@ function AppRoutes() {
               <Route path="/acknowledgments" element={<Acknowledgments />} />
               <Route path="/about" element={<About />} />
               <Route path="/case-studies" element={<CaseStudies />} />
-              {/* <Route
-                path="/case-studies/:sectionId/:subsectionId/:slug"
-                element={<CaseStudyPage />}
-              /> */}
               <Route
                 path="/case-studies/:sectionId/:subsectionId/:slug"
-                element={<CaseStudyPrimerRedirect />}
+                element={<CaseStudyPage />}
               />
               <Route
                 path="/search/:query/:page"

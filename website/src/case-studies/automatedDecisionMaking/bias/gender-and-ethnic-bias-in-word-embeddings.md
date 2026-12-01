@@ -1,5 +1,5 @@
 ---
-title: "Case Study: Gender and Ethnic Bias in Word Embeddings"
+title: "Gender and Ethnic Bias in Word Embeddings"
 tags: ["automatedDecisionMaking", "bias"]
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "Case Study: National Association of the Deaf v. Harvard University and MIT"
+title: "National Association of the Deaf v. Harvard University and MIT"
 tags: ["accessibility", "accessibilityStandards"]
 ---
 

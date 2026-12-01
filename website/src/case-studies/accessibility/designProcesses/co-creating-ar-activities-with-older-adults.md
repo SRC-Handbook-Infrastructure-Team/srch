@@ -1,5 +1,5 @@
 ---
-title: "Case Study: Co-Creating AR Activities with Older Adults"
+title: "Co-Creating AR Activities with Older Adults"
 tags: ["accessibility", "designProcesses"]
 ---
 

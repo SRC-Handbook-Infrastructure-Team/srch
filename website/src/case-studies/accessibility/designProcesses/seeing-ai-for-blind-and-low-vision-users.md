@@ -1,6 +1,7 @@
 ---
-title: "Case Study: Target Group"
+title: "Target Group"
 tags: ["accessibility", "designProcesses"]
+libraryTitle: "Designing for Blind and Low-Vision Users (Microsoft Seeing AI)"
 ---
 
 [Seeing AI](https://blogs.microsoft.com/accessibility/seeing-ai-app-launches-on-android-including-new-and-updated-features-and-new-languages/), a mobile app developed by Microsoft, was designed specifically for people with visual impairments, blindness, or low vision.

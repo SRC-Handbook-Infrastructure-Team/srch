@@ -67,6 +67,12 @@ export function parseCaseStudy(markdown, id = "case study") {
     throw new Error(`${id}: title is required`);
   }
   if (
+    metadata.libraryTitle !== undefined &&
+    (typeof metadata.libraryTitle !== "string" || !metadata.libraryTitle.trim())
+  ) {
+    throw new Error(`${id}: libraryTitle must be a non-empty string`);
+  }
+  if (
     metadata.tags !== undefined &&
     (!Array.isArray(metadata.tags) ||
       metadata.tags.some((tag) => typeof tag !== "string"))
@@ -84,7 +90,7 @@ export function parseCaseStudy(markdown, id = "case study") {
     );
   }
   const refs = Array.from(
-    (metadata.title + "\n" + body).matchAll(/\[\^([^\]]+)\]/g),
+    ([metadata.title, metadata.libraryTitle, body].join("\n")).matchAll(/\[\^([^\]]+)\]/g),
     (m) => m[1],
   );
   for (const key of refs) {
@@ -93,6 +99,8 @@ export function parseCaseStudy(markdown, id = "case study") {
   }
   return {
     title: metadata.title,
+    type: metadata.type,
+    libraryTitle: metadata.libraryTitle,
     tags: metadata.tags || [],
     content: body,
     definitions,
@@ -162,7 +170,11 @@ export function composeCaseStudyMarkdown(markdown, studies) {
           remap[key] === undefined ? full : `[^${remap[key]}]`,
         );
       const title = rewrite(study.title);
-      const heading = /^Case Stud(?:y|ies):/i.test(title) ? title : `Case Study: ${title}`;
+      const heading = study.type === "note"
+        ? `Note: ${title}`
+        : study.type === "sidebar"
+          ? `Sidebar: ${title}`
+          : /^Case Stud(?:y|ies):/i.test(title) ? title : `Case Study: ${title}`;
       const replacement = `Heading: ${heading}\n${rewrite(study.content)}`;
       return block.replace(/^[ \t]*CaseStudy:[ \t]*\S+[ \t]*$/m, replacement);
     })

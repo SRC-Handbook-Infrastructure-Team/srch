@@ -1,5 +1,7 @@
 // These drawers got clearer names, this file is here to keep old bookmarks and shared links working (for now)
 export const drawerAliases = {
+  "accessibility/accessibilityStandards/dominos-pizza-robles": "risk-legal-action",
+  "accessibility/accessibilityStandards/nad-harvard-mit-captioning": "level-aa-expands",
   "accessibility/biasesInDesign/mouse": "mouse-reliance-for-navigation",
   "accessibility/designProcesses/feedback":
     "whatsapp-message-delivery-feedback",
@@ -11,8 +13,10 @@ export const drawerAliases = {
     "unified-payments-interface",
   "accessibility/whatIsAccessibility/digital-equity-upi-and-black-girls-code":
     "unified-payments-interface",
-  "accessibility/whatIsAccessibility/in-practice": "iphone-home-screens",
-  "accessibility/whatIsAccessibility/perspectives": "disability-hackathons",
+  "accessibility/whatIsAccessibility/in-practice": "universal-design-on-the-iphone-home-screen",
+  "accessibility/whatIsAccessibility/iphone-home-screens": "universal-design-on-the-iphone-home-screen",
+  "accessibility/whatIsAccessibility/perspectives": "designing-assistive-technology-at-hackathons",
+  "accessibility/whatIsAccessibility/disability-hackathons": "designing-assistive-technology-at-hackathons",
   "accessibility/whatIsAccessibility/we-are-familiar-with":
     "transcripts-and-high-contrast-displays",
   "automatedDecisionMaking/bias/case-study-by-mit-researchers":

@@ -1,6 +1,7 @@
 ---
-title: "Case Study: Inclusive Design"
+title: "Inclusive Design"
 tags: ["accessibility", "designProcesses"]
+libraryTitle: "Inclusive Design (Xbox Adaptive Controller)"
 ---
 
 The [Microsoft Xbox Adaptive Controller](https://www.xbox.com/en-US/accessories/controllers/xbox-adaptive-controller), a controller that supports gamers with limited mobility, exemplifies inclusive design as it dives into identifying flaws in traditional controllers for its specific audience and designing a more inclusive alternative.

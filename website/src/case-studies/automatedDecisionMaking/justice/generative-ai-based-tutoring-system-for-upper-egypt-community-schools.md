@@ -1,5 +1,5 @@
 ---
-title: "Case Study: AI Tutoring in Upper Egypt"
+title: "AI Tutoring in Upper Egypt"
 tags: ["automatedDecisionMaking", "justice"]
 ---
 
