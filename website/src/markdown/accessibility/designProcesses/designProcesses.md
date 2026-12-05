@@ -23,7 +23,7 @@ Hick’s Law (or the Hick-Hyman Law) states that the time it takes to make a dec
 
 Simplifying choices improves efficiency and reduces cognitive load for users. When interfaces minimize unnecessary decisions, users can act more quickly and confidently. For accessibility, reducing cognitive demands especially supports users with ADHD, memory differences, or cognitive impairments.
 
-**Case Study:** {simplifying-choices|Simplifying Choices}
+**Example:** {simplifying-choices|Simplifying Choices}
 
 Applying Hick's Law reduces confusion and creates interfaces that are easier to use for users with cognitive differences. Thoughtful simplification prevents oversimplification—removing too many cues (e.g., physical buttons) can harm users who rely on tactile or patterned input.
 
@@ -33,7 +33,7 @@ An **affordance** is a property of an object that, based on its design, suggests
 
 Clear affordances and signifiers make an interface intuitive and easier to use. Accessibility is improved when users can immediately perceive what actions are possible and how to execute them, even when their attention or sensory abilities vary.
 
-**Case Study:** {affordance-and-signifiers|Universal Symbols}
+**Example:** {affordance-and-signifiers|Universal Symbols}
 
 Strong affordances and signifiers reduce learning time and prevent user errors, especially for disabled users, as clear cues ensure they can use the product confidently without trial-and-error.
 
@@ -43,7 +43,7 @@ Strong affordances and signifiers reduce learning time and prevent user errors, 
 
 Intuitive, well-mapped interfaces reduce errors and improve learnability. Mapping supports accessibility by allowing users to understand a system’s functionality without trial-and-error, whereas bad mapping may significantly confuse users.
 
-**Case Study:** {iphone-volume-and-brightness-sliders|Mapping}
+**Example:** {iphone-volume-and-brightness-sliders|Mapping}
 
 Good mapping supports users with limited reasoning or memory by making systems more predictable.
 
@@ -53,7 +53,7 @@ Good mapping supports users with limited reasoning or memory by making systems m
 
 Feedback confirms to users that actions have been received, so that users understand the status of both the system and their action. Strong feedback is an important part of accessible design, as it makes sure that users with cognitive or sensory differences can still perceive outcomes clearly.
 
-**Case Study:** {whatsapp-message-delivery-feedback|Feedback}
+**Example:** {whatsapp-message-delivery-feedback|Feedback}
 
 Clear multimodal feedback prevents user errors and supports accessibility across sensory differences.
 
@@ -73,7 +73,7 @@ The importance of designing for a target group lies in meeting specialized needs
 
 This orientation helps ensure that a clearly defined group’s needs are met more effectively than they would be through general-purpose design.
 
-**Case Study:** {seeing-ai-for-blind-and-low-vision-users|Target Group}
+**Example:** {seeing-ai-for-blind-and-low-vision-users|Target Group}
 
 ### Universal Design
 
@@ -81,7 +81,7 @@ This orientation helps ensure that a clearly defined group’s needs are met mor
 
 Universal design helps reduce the likelihood of excluding users by anticipating any potential variations between users at the early stages of design, ensuring that it is a consistent and accessible experience for everyone.
 
-**Case Study:** {universal-design|Universal Design}
+**Example:** {universal-design|Universal Design}
 
 ### Inclusive Design
 
@@ -96,7 +96,7 @@ Going more in depth, inclusive design is a **human-centered** approach that cons
 
 <!-- The weird &#8209; and &nbsp; are to make those stay on one line -->
 
-**Case Study:** {inclusive-design|Inclusive Design}
+**Example:** {inclusive-design|Inclusive Design}
 
 ### Curb Cut Effect
 
@@ -106,7 +106,7 @@ The **curb cut effect** is not a design orientation itself, but an outcome that 
 
 After World War II, disabled veterans in the United States advocated for curb cuts (short ramps from sidewalks to adjoining streets) to increase their access in the built environment. Advocacy eventually led to legislation mandating curb cuts in federally funded facilities.[^10] Curb cuts also benefit people pushing strollers or luggage, demonstrating that when we design for those at the margins, we often create better experiences for everyone.
 
-**Case Study:** {closed-captions|Closed Captions}
+**Example:** {closed-captions|Closed Captions}
 
 However, the curb cut effect is not always guaranteed. If a design solves a barrier that only applies to a very specific context, the benefits may not extend beyond that group. This is why understanding design orientations and using inclusive methods, as well as following accessibility standards, increases the likelihood of improving usability.
 
@@ -134,7 +134,7 @@ User research moves assumptions into evidence-based insights, ensuring the desig
 
 Participatory design incorporates meaningful user participation and perspectives, especially for **underserved groups**, without granting full decision-making power.
 
-**Case Study:** {co-creating-ar-activities-with-older-adults|Participatory Design}
+**Example:** {co-creating-ar-activities-with-older-adults|Participatory Design}
 
 ### Co-Design
 
@@ -142,7 +142,7 @@ Participatory design incorporates meaningful user participation and perspectives
 
 Co-design helps designers better understand user needs, increasing user engagement and promoting collaboration among stakeholders, all leading to more user-centered, engaged, creative, and innovative outcomes. Co-design is especially valuable in contexts where standard research methods may exclude participants, such as **children** or older adults with complex communication or cognitive needs.
 
-**Case Study:** {co-designing-with-kids-with-complex-needs|Co-designing with Kids with Complex Needs}
+**Example:** {co-designing-with-kids-with-complex-needs|Co-designing with Kids with Complex Needs}
 
 ### Arnstein’s Ladder of Participation
 

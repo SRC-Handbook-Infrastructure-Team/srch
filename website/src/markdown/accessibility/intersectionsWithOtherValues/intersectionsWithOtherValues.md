@@ -93,7 +93,7 @@ Accessibility and usability are deeply intertwined. From the Disability lens, ac
 
 - **Tension:** In some cases, the challenge is not only between accessibility and general usability, but also between different accessibility needs themselves. For example, over-labeling every element for screen readers can create verbose, cluttered audio output that is difficult to navigate.[^1] Similarly, adding too many specialized modes or controls for different disabilities into a single menu can be overwhelming for users with cognitive disabilities, paradoxically making the product less usable. In these cases, the issue is usually not accessibility itself, but inaccessible implementation or poor organization of accessibility features.
 
-**Case Study:** {accessibility-is-not-one-size-fits-all|Accessibility vs. Accessibility}
+**Example:** {accessibility-is-not-one-size-fits-all|Accessibility vs. Accessibility}
 
 - **Synergy:** Nearly all accessibility best practices are also usability best practices. High-contrast mode, designed for low vision, is now a universal feature for reducing eye strain or improving visibility in bright light. Clear layouts and plain language (for cognitive accessibility) help all users navigate more efficiently.[^21] Keyboard-only navigation (for mobility impairments) also benefits users who prefer not to use a mouse.
 
